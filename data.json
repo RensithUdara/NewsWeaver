@@ -697462,5 +697462,11 @@
         "url": "https://opendingo.com/",
         "timestamp": "2026-11-28T21:16:08.190856",
         "source": "Hacker News"
+    },
+    {
+        "title": "Dynamic-Size Superblock Management Based on Buddy System for Modern SSDs",
+        "url": "https://dl.acm.org/doi/10.1145/3860055",
+        "timestamp": "2026-11-28T21:16:08.190885",
+        "source": "Hacker News"
     }
 ]
