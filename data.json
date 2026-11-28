@@ -697348,5 +697348,11 @@
         "url": "https://www.producthunt.com/products/ro",
         "timestamp": "2026-11-28T13:32:38.145303",
         "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+        "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+        "timestamp": "2026-11-28T21:16:07.951489",
+        "source": "Hacker News"
     }
 ]
