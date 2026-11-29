@@ -698500,5 +698500,11 @@
         "url": "https://news.ycombinator.com/item?id=50690621",
         "timestamp": "2026-11-29T18:50:09.779715",
         "source": "Hacker News"
+    },
+    {
+        "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm",
+        "url": "https://github.com/bochum-crypto/subexponential-ecdl/tree/main",
+        "timestamp": "2026-11-29T18:50:09.779732",
+        "source": "Hacker News"
     }
 ]
