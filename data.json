@@ -698104,5 +698104,11 @@
         "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
         "timestamp": "2026-11-29T10:29:33.593797",
         "source": "Hacker News"
+    },
+    {
+        "title": "Classic Shift Ciphers with `lens` and `finite-typelits`",
+        "url": "https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html",
+        "timestamp": "2026-11-29T10:29:33.593813",
+        "source": "Hacker News"
     }
 ]
