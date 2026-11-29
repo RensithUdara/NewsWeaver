@@ -698302,5 +698302,11 @@
         "url": "https://bbenchoff.com/pages/Salesforce.html",
         "timestamp": "2026-11-29T18:50:09.570773",
         "source": "Hacker News"
+    },
+    {
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "timestamp": "2026-11-29T18:50:09.570789",
+        "source": "Hacker News"
     }
 ]
