@@ -697684,5 +697684,11 @@
         "url": "https://blog.jsbarretto.com/post/understanding",
         "timestamp": "2026-11-29T02:10:38.123442",
         "source": "Hacker News"
+    },
+    {
+        "title": "Lua as a Query Language",
+        "url": "https://remy.wang/blog/lua-ql.html",
+        "timestamp": "2026-11-29T02:10:38.123477",
+        "source": "Hacker News"
     }
 ]
