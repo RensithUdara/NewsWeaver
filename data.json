@@ -697888,5 +697888,11 @@
         "url": "https://robotsandstartups.substack.com/p/how-1-trillion-in-us-defense-funding",
         "timestamp": "2026-11-29T02:10:38.381607",
         "source": "Hacker News"
+    },
+    {
+        "title": "Nvdriver: a Rust Nvidia driver with unlocked V100 memory clocks",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "timestamp": "2026-11-29T02:10:38.381641",
+        "source": "Hacker News"
     }
 ]
