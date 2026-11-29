@@ -698386,5 +698386,11 @@
         "url": "https://www.oliviali.me/freebiotics",
         "timestamp": "2026-11-29T18:50:09.571089",
         "source": "Hacker News"
+    },
+    {
+        "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+        "url": "https://github.com/BobClawblaw/torqwave",
+        "timestamp": "2026-11-29T18:50:09.571103",
+        "source": "Hacker News"
     }
 ]
