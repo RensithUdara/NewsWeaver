@@ -697942,5 +697942,11 @@
         "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
         "timestamp": "2026-11-29T10:29:33.355569",
         "source": "Hacker News"
+    },
+    {
+        "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+        "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+        "timestamp": "2026-11-29T10:29:33.355657",
+        "source": "Hacker News"
     }
 ]
