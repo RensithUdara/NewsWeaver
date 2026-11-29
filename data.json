@@ -698290,5 +698290,11 @@
         "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
         "timestamp": "2026-11-29T18:50:09.570739",
         "source": "Hacker News"
+    },
+    {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "timestamp": "2026-11-29T18:50:09.570756",
+        "source": "Hacker News"
     }
 ]
