@@ -698062,5 +698062,11 @@
         "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
         "timestamp": "2026-11-29T10:29:33.593678",
         "source": "Hacker News"
+    },
+    {
+        "title": "Counting \"Go\" on Hacker News, using a Jev-like decision model",
+        "url": "https://github.com/ianTPE/hn-topic-race/blob/main/docs/counting-go.md",
+        "timestamp": "2026-11-29T10:29:33.593695",
+        "source": "Hacker News"
     }
 ]
