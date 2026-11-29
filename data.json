@@ -697798,5 +697798,11 @@
         "url": "https://opnsky.com",
         "timestamp": "2026-11-29T02:10:38.381075",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Softfpu – a software x87 FPU in Rust, verified against Intel hardware",
+        "url": "https://github.com/robertothais/softfpu",
+        "timestamp": "2026-11-29T02:10:38.381107",
+        "source": "Hacker News"
     }
 ]
