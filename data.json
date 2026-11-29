@@ -697960,5 +697960,11 @@
         "url": "https://ossgolf.com/posts/osstaglab/",
         "timestamp": "2026-11-29T10:29:33.355707",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+        "url": "https://github.com/petabyt/clanker-rkqemu",
+        "timestamp": "2026-11-29T10:29:33.355740",
+        "source": "Hacker News"
     }
 ]
