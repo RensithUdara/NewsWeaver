@@ -698074,5 +698074,11 @@
         "url": "https://nibblestew.blogspot.com/2026/11/welcome-to-soviet-union-20-comrade.html",
         "timestamp": "2026-11-29T10:29:33.593711",
         "source": "Hacker News"
+    },
+    {
+        "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+        "url": "https://github.com/Th0rgal/satmux",
+        "timestamp": "2026-11-29T10:29:33.593729",
+        "source": "Hacker News"
     }
 ]
