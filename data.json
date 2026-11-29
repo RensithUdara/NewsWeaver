@@ -698344,5 +698344,11 @@
         "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
         "timestamp": "2026-11-29T18:50:09.570932",
         "source": "Hacker News"
+    },
+    {
+        "title": "Marmot, an Alternative Go Compiler",
+        "url": "https://marmot.gaurav.zip/",
+        "timestamp": "2026-11-29T18:50:09.570946",
+        "source": "Hacker News"
     }
 ]
