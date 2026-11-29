@@ -698326,5 +698326,11 @@
         "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
         "timestamp": "2026-11-29T18:50:09.570874",
         "source": "Hacker News"
+    },
+    {
+        "title": "A portable SCTP userland stack",
+        "url": "https://github.com/sctplab/usrsctp",
+        "timestamp": "2026-11-29T18:50:09.570889",
+        "source": "Hacker News"
     }
 ]
