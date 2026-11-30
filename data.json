@@ -698668,5 +698668,11 @@
         "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
         "timestamp": "2026-11-30T00:54:40.968707",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+        "url": "https://github.com/oxydizer/rediwm",
+        "timestamp": "2026-11-30T00:54:40.968788",
+        "source": "Hacker News"
     }
 ]
