@@ -699436,5 +699436,11 @@
         "url": "https://github.com/oliverzink/open-historical-problems",
         "timestamp": "2026-11-30T22:42:39.881119",
         "source": "Hacker News"
+    },
+    {
+        "title": "An introduction to wheel variants for Python package maintainers",
+        "url": "https://astral.sh/blog/wheel-variants-for-maintainers",
+        "timestamp": "2026-11-30T22:42:39.881139",
+        "source": "Hacker News"
     }
 ]
