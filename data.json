@@ -699322,5 +699322,11 @@
         "url": "https://rtfeldman.com/roc-0.1.0",
         "timestamp": "2026-11-30T22:42:39.824504",
         "source": "Hacker News"
+    },
+    {
+        "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+        "url": "https://github.com/maam00/fujikit",
+        "timestamp": "2026-11-30T22:42:39.824523",
+        "source": "Hacker News"
     }
 ]
