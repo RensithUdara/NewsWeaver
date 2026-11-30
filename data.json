@@ -699496,5 +699496,11 @@
         "url": "https://italiaciv.it/",
         "timestamp": "2026-11-30T22:42:39.881316",
         "source": "Hacker News"
+    },
+    {
+        "title": "Running the Nvidia driver inside baremetal UEFI (and a GPU enabled LLM)",
+        "url": "https://github.com/bane9/GPUOS",
+        "timestamp": "2026-11-30T22:42:39.881335",
+        "source": "Hacker News"
     }
 ]
