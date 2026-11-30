@@ -699262,5 +699262,11 @@
         "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
         "timestamp": "2026-11-30T22:42:39.824317",
         "source": "Hacker News"
+    },
+    {
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/",
+        "timestamp": "2026-11-30T22:42:39.824336",
+        "source": "Hacker News"
     }
 ]
