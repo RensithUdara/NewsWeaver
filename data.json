@@ -699358,5 +699358,11 @@
         "url": "https://trentorch.com/",
         "timestamp": "2026-11-30T22:42:39.824630",
         "source": "Hacker News"
+    },
+    {
+        "title": "How we got RCE in ARTEX",
+        "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+        "timestamp": "2026-11-30T22:42:39.824649",
+        "source": "Hacker News"
     }
 ]
