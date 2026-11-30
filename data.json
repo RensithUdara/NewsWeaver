@@ -698914,5 +698914,11 @@
         "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
         "timestamp": "2026-11-30T09:18:28.614422",
         "source": "Hacker News"
+    },
+    {
+        "title": "The state of Rust allocators in 2026: stabilised",
+        "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+        "timestamp": "2026-11-30T09:18:28.614462",
+        "source": "Hacker News"
     }
 ]
