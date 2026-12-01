@@ -699742,5 +699742,11 @@
         "url": "https://blog.cloudflare.com/open-clairic/",
         "timestamp": "2026-12-01T11:14:25.448255",
         "source": "Hacker News"
+    },
+    {
+        "title": "Hetzner Inference API",
+        "url": "https://www.hetzner.com/ai/inference-api/",
+        "timestamp": "2026-12-01T11:14:25.448278",
+        "source": "Hacker News"
     }
 ]
