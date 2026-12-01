@@ -699724,5 +699724,11 @@
         "url": "https://cirg.org/statements/1/",
         "timestamp": "2026-12-01T11:14:25.448156",
         "source": "Hacker News"
+    },
+    {
+        "title": "Bob's Company",
+        "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+        "timestamp": "2026-12-01T11:14:25.448195",
+        "source": "Hacker News"
     }
 ]
