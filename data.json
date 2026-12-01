@@ -699910,5 +699910,11 @@
         "url": "https://noxterminal.app/",
         "timestamp": "2026-12-01T11:14:25.580995",
         "source": "Hacker News"
+    },
+    {
+        "title": "Zirah: A Post-Quantum True Random Number Generator Hardware Signer",
+        "url": "https://arxiv.org/abs/2611.08200",
+        "timestamp": "2026-12-01T11:14:25.581015",
+        "source": "Hacker News"
     }
 ]
