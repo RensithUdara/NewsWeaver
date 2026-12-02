@@ -700372,5 +700372,11 @@
         "url": "https://news.ycombinator.com/item?id=50726662",
         "timestamp": "2026-12-02T09:04:27.461896",
         "source": "Hacker News"
+    },
+    {
+        "title": "What AI Cannot Solve: Rethinking the Foundations of Cryptography",
+        "url": "https://arxiv.org/abs/2611.41407",
+        "timestamp": "2026-12-02T09:04:27.461922",
+        "source": "Hacker News"
     }
 ]
