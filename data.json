@@ -700348,5 +700348,11 @@
         "url": "https://ikashnitsky.phd/2026/half-empty/",
         "timestamp": "2026-12-02T09:04:27.461757",
         "source": "Hacker News"
+    },
+    {
+        "title": "AWS goes all in on DuckDB to power analytics for the agentic era",
+        "url": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
+        "timestamp": "2026-12-02T09:04:27.461814",
+        "source": "Hacker News"
     }
 ]
