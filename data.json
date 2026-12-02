@@ -700186,5 +700186,11 @@
         "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
         "timestamp": "2026-12-02T09:04:27.399211",
         "source": "Hacker News"
+    },
+    {
+        "title": "Ty 1.0: Fast Python type checker and language server",
+        "url": "https://astral.sh/blog/ty-1.0",
+        "timestamp": "2026-12-02T09:04:27.399238",
+        "source": "Hacker News"
     }
 ]
