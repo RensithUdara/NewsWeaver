@@ -700288,5 +700288,11 @@
         "url": "https://www.sltrib.com/annual-report-2026/",
         "timestamp": "2026-12-02T09:04:27.399644",
         "source": "Hacker News"
+    },
+    {
+        "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+        "timestamp": "2026-12-02T09:04:27.399669",
+        "source": "Hacker News"
     }
 ]
