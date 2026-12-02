@@ -700150,5 +700150,11 @@
         "url": "https://www.aboutamazon.com/amazon-ergo",
         "timestamp": "2026-12-02T09:04:27.399036",
         "source": "Hacker News"
+    },
+    {
+        "title": "TinyGo 0.45.0",
+        "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+        "timestamp": "2026-12-02T09:04:27.399069",
+        "source": "Hacker News"
     }
 ]
