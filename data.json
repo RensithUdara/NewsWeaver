@@ -700390,5 +700390,11 @@
         "url": "https://berkshirehathaway.com/dec0126.pdf",
         "timestamp": "2026-12-02T09:04:27.461974",
         "source": "Hacker News"
+    },
+    {
+        "title": "Shadow PC's 48-hour \"technical instability\": Rebuilding GPU servers mid-attack",
+        "url": "https://status.shadow.tech/pages/incident/5bbcb1b0b0936904c004bbeb/6b0c8560f0b11212b8b0e1ee?_gl=1*lvewjk*_gcl_au*OTM3MzYzNzEzLjE3OTI1MjM2NzI.*_ga*MTE3MDgyMjI0NS4xNzkwMTA2OTcx*_ga_1QYWQ4CTNZ*czE3OTYxOTg5MzEkbzEyJGcxJHQxNzk2MTk5MDg0JGozOSRsMCRoMTc4NjQ1OTY0MA..*_fplc*cktVRzFOTTclMkIyalYyc0JoRFIycGslMkY2NnNvUUZmbGZsTWp2aE0wdUZYbFBwZ3BXTXZaJTJGbUxqU3dVWVNKaHFmc2NUJTJCejQwN3RoN1Bua3NydUJ5STlCZ21VR3M5VmsxbVF6VXZ3JTJGZHo0VjJGVGcyY0lMdVJwdnVmbk90dFU4dyUzRCUzRA..",
+        "timestamp": "2026-12-02T09:04:27.462003",
+        "source": "Hacker News"
     }
 ]
