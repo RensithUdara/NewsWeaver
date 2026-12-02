@@ -700468,5 +700468,11 @@
         "url": "https://allenai.org/blog/dr-tulu2",
         "timestamp": "2026-12-02T09:04:27.462332",
         "source": "Hacker News"
+    },
+    {
+        "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+        "url": "https://github.com/allenai/dr-tulu2",
+        "timestamp": "2026-12-02T09:04:27.462358",
+        "source": "Hacker News"
     }
 ]
