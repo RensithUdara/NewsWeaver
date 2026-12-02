@@ -700234,5 +700234,11 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
         "timestamp": "2026-12-02T09:04:27.399420",
         "source": "Hacker News"
+    },
+    {
+        "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+        "url": "https://caveman.so/news/introducing-caveling-2-mini",
+        "timestamp": "2026-12-02T09:04:27.399445",
+        "source": "Hacker News"
     }
 ]
