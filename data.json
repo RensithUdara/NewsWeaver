@@ -700474,5 +700474,11 @@
         "url": "https://github.com/allenai/dr-tulu2",
         "timestamp": "2026-12-02T09:04:27.462358",
         "source": "Hacker News"
+    },
+    {
+        "title": "Deterministic pre-execution gate vs. LLM refusal on identical grid JSON",
+        "url": "https://github.com/panxnubis/MidnightSun",
+        "timestamp": "2026-12-02T09:04:27.462384",
+        "source": "Hacker News"
     }
 ]
