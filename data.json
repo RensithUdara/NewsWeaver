@@ -700432,5 +700432,11 @@
         "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
         "timestamp": "2026-12-02T09:04:27.462172",
         "source": "Hacker News"
+    },
+    {
+        "title": "PocketRL: Training a 7B Language Model with RL on One RTX 5090",
+        "url": "https://arxiv.org/abs/2611.37942",
+        "timestamp": "2026-12-02T09:04:27.462199",
+        "source": "Hacker News"
     }
 ]
