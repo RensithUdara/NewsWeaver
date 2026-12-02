@@ -700462,5 +700462,11 @@
         "url": "https://slop.boutique/",
         "timestamp": "2026-12-02T09:04:27.462307",
         "source": "Hacker News"
+    },
+    {
+        "title": "DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "url": "https://allenai.org/blog/dr-tulu2",
+        "timestamp": "2026-12-02T09:04:27.462332",
+        "source": "Hacker News"
     }
 ]
