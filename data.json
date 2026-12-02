@@ -700258,5 +700258,11 @@
         "url": "https://hugo0.com/micromorts",
         "timestamp": "2026-12-02T09:04:27.399519",
         "source": "Hacker News"
+    },
+    {
+        "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+        "timestamp": "2026-12-02T09:04:27.399544",
+        "source": "Hacker News"
     }
 ]
