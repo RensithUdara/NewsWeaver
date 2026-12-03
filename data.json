@@ -700942,5 +700942,11 @@
         "url": "https://100poets.com/index/index-by-number/",
         "timestamp": "2026-12-03T11:22:41.995721",
         "source": "Hacker News"
+    },
+    {
+        "title": "Static Recompilation of Age of Empires II PS2 Running Natively on Sega Dreamcast",
+        "url": "https://github.com/javierbule/aoe2-dc-recomp",
+        "timestamp": "2026-12-03T11:22:41.995754",
+        "source": "Hacker News"
     }
 ]
