@@ -700750,5 +700750,11 @@
         "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
         "timestamp": "2026-12-03T11:22:41.850546",
         "source": "Hacker News"
+    },
+    {
+        "title": "Memory Safety for Skeptics – Queue",
+        "url": "https://queue.acm.org/doi/10.1145/3773095",
+        "timestamp": "2026-12-03T11:22:41.850579",
+        "source": "Hacker News"
     }
 ]
