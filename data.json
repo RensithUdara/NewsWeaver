@@ -700972,5 +700972,11 @@
         "url": "https://linux-doctor.com/latest",
         "timestamp": "2026-12-03T11:22:41.995896",
         "source": "Hacker News"
+    },
+    {
+        "title": "Handling dates and times in SQL queries with PostgreSQL",
+        "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+        "timestamp": "2026-12-03T11:22:41.995928",
+        "source": "Hacker News"
     }
 ]
