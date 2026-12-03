@@ -700996,5 +700996,11 @@
         "url": "https://arxiv.org/abs/2611.29087",
         "timestamp": "2026-12-03T11:22:41.996026",
         "source": "Hacker News"
+    },
+    {
+        "title": "Firecrawl Local",
+        "url": "https://github.com/firecrawl/firecrawl/tree/main/apps/local",
+        "timestamp": "2026-12-03T11:22:41.996057",
+        "source": "Hacker News"
     }
 ]
