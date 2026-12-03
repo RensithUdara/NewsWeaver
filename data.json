@@ -701080,5 +701080,11 @@
         "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
         "timestamp": "2026-12-03T11:22:42.122441",
         "source": "Dev.to"
+    },
+    {
+        "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us",
+        "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f",
+        "timestamp": "2026-12-03T11:22:42.122442",
+        "source": "Dev.to"
     }
 ]
