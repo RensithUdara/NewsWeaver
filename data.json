@@ -700792,5 +700792,11 @@
         "url": "https://www.youtube.com/watch?v=ln0zZcQXv38",
         "timestamp": "2026-12-03T11:22:41.850803",
         "source": "Hacker News"
+    },
+    {
+        "title": "Zig gets improved float parser/formatter",
+        "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+        "timestamp": "2026-12-03T11:22:41.850835",
+        "source": "Hacker News"
     }
 ]
