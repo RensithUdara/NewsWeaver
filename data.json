@@ -700846,5 +700846,11 @@
         "url": "https://guitarist.tools",
         "timestamp": "2026-12-03T11:22:41.851145",
         "source": "Hacker News"
+    },
+    {
+        "title": "OpenAI Erlang SDK – Native OpenAI API Integration for Erlang/OTP",
+        "url": "https://github.com/scalicon/openai-erlang",
+        "timestamp": "2026-12-03T11:22:41.995206",
+        "source": "Hacker News"
     }
 ]
