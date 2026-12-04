@@ -701320,5 +701320,11 @@
         "url": "https://tailscale.com/blog/pqc-key-exchange",
         "timestamp": "2026-12-04T07:21:39.962736",
         "source": "Hacker News"
+    },
+    {
+        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "timestamp": "2026-12-04T07:21:39.962768",
+        "source": "Hacker News"
     }
 ]
