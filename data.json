@@ -702406,5 +702406,11 @@
         "url": "http://\\..",
         "timestamp": "2026-12-04T23:17:08.559316",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+        "url": "https://github.com/arsentev-ai/arsguard",
+        "timestamp": "2026-12-04T23:17:08.559330",
+        "source": "Hacker News"
     }
 ]
