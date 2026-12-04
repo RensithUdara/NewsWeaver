@@ -701314,5 +701314,11 @@
         "url": "https://blog.cloudflare.com/project-quantum-leap/",
         "timestamp": "2026-12-04T07:21:39.962703",
         "source": "Hacker News"
+    },
+    {
+        "title": "Post-quantum key exchange in Tailscale v1.106",
+        "url": "https://tailscale.com/blog/pqc-key-exchange",
+        "timestamp": "2026-12-04T07:21:39.962736",
+        "source": "Hacker News"
     }
 ]
