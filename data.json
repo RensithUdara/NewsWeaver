@@ -702154,5 +702154,11 @@
         "url": "https://blesswrong.com",
         "timestamp": "2026-12-04T23:17:08.355274",
         "source": "Hacker News"
+    },
+    {
+        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "timestamp": "2026-12-04T23:17:08.355291",
+        "source": "Hacker News"
     }
 ]
