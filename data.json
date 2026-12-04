@@ -701440,5 +701440,11 @@
         "url": "https://playground.archlang.uk/",
         "timestamp": "2026-12-04T07:21:39.963392",
         "source": "Hacker News"
+    },
+    {
+        "title": "NixOS 26.11",
+        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+        "timestamp": "2026-12-04T07:21:39.963424",
+        "source": "Hacker News"
     }
 ]
