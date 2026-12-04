@@ -701296,5 +701296,11 @@
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "timestamp": "2026-12-04T07:21:39.962600",
         "source": "Hacker News"
+    },
+    {
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "timestamp": "2026-12-04T07:21:39.962636",
+        "source": "Hacker News"
     }
 ]
