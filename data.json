@@ -701500,5 +701500,11 @@
         "url": "https://github.com/hardenedlinux/SonicBoom/releases/tag/v0.1.0",
         "timestamp": "2026-12-04T07:21:40.205152",
         "source": "Hacker News"
+    },
+    {
+        "title": "Wireshark 5.0.0",
+        "url": "https://www.wireshark.org/docs/relnotes/wireshark-5.0.0.html",
+        "timestamp": "2026-12-04T07:21:40.205184",
+        "source": "Hacker News"
     }
 ]
