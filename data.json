@@ -701884,5 +701884,11 @@
         "url": "https://github.com/weavon/weavon",
         "timestamp": "2026-12-04T16:12:44.646873",
         "source": "Hacker News"
+    },
+    {
+        "title": "If you use Tokio, you should override the default allocator",
+        "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+        "timestamp": "2026-12-04T16:12:44.646893",
+        "source": "Hacker News"
     }
 ]
