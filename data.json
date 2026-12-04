@@ -701548,5 +701548,11 @@
         "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
         "timestamp": "2026-12-04T07:21:40.205410",
         "source": "Hacker News"
+    },
+    {
+        "title": "Spatie ported their Laravel packages to Rust and Go",
+        "url": "https://spatie.be/blog/weve-brought-our-packages-to-rust",
+        "timestamp": "2026-12-04T07:21:40.205441",
+        "source": "Hacker News"
     }
 ]
