@@ -701878,5 +701878,11 @@
         "url": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
         "timestamp": "2026-12-04T16:12:44.646851",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://github.com/weavon/weavon",
+        "timestamp": "2026-12-04T16:12:44.646873",
+        "source": "Hacker News"
     }
 ]
