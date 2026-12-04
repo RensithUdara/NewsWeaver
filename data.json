@@ -701524,5 +701524,11 @@
         "url": "https://nc-voter-dashboard.puter.site/",
         "timestamp": "2026-12-04T07:21:40.205283",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Thinpack.js – Pack tsc into a 9 MiB binary with QuickJS (vs 110M Bun)",
+        "url": "https://thinpack.dev/how-it-works",
+        "timestamp": "2026-12-04T07:21:40.205314",
+        "source": "Hacker News"
     }
 ]
