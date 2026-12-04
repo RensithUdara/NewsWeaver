@@ -701920,5 +701920,11 @@
         "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6407.pdf",
         "timestamp": "2026-12-04T16:12:44.646996",
         "source": "Hacker News"
+    },
+    {
+        "title": "mbx 2.0 – Shared Rust build cache with incremental CI builds",
+        "url": "https://github.com/jdx/mr-boxington/releases/tag/v2.0.0",
+        "timestamp": "2026-12-04T16:12:44.647016",
+        "source": "Hacker News"
     }
 ]
