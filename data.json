@@ -701992,5 +701992,11 @@
         "url": "https://www.bbc.com/news/articles/c6rmgld3l4p1o",
         "timestamp": "2026-12-04T16:12:44.647276",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: MCP Console – A sandboxed, polyglot REPL for agents",
+        "url": "https://github.com/posit-dev/mcp-console",
+        "timestamp": "2026-12-04T16:12:44.647310",
+        "source": "Hacker News"
     }
 ]
