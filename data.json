@@ -701290,5 +701290,11 @@
         "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
         "timestamp": "2026-12-04T07:21:39.962563",
         "source": "Hacker News"
+    },
+    {
+        "title": "Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "timestamp": "2026-12-04T07:21:39.962600",
+        "source": "Hacker News"
     }
 ]
