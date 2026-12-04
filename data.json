@@ -701392,5 +701392,11 @@
         "url": "https://bfl.ai/blog/flux-3-1",
         "timestamp": "2026-12-04T07:21:39.963142",
         "source": "Hacker News"
+    },
+    {
+        "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+        "url": "https://ctlogs.dev/",
+        "timestamp": "2026-12-04T07:21:39.963173",
+        "source": "Hacker News"
     }
 ]
