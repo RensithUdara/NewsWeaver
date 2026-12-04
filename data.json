@@ -701566,5 +701566,11 @@
         "url": "https://news.ycombinator.com/item?id=50757067",
         "timestamp": "2026-12-04T07:21:40.205503",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rust Anything: Migrate your app to Rust and check it still behaves the same",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "timestamp": "2026-12-04T07:21:40.205535",
+        "source": "Hacker News"
     }
 ]
