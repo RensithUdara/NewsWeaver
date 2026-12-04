@@ -702136,5 +702136,11 @@
         "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
         "timestamp": "2026-12-04T16:12:45.048091",
         "source": "TechCrunch"
+    },
+    {
+        "title": "Strings in text-overflow: A Win for Truncated Text",
+        "url": "https://css-tricks.com/css-text-overflow-strings/",
+        "timestamp": "2026-12-04T16:12:46.474362",
+        "source": "CSS-Tricks"
     }
 ]
