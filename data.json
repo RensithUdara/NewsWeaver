@@ -702190,5 +702190,11 @@
         "url": "https://ritmps.github.io/chumps/",
         "timestamp": "2026-12-04T23:17:08.355385",
         "source": "Hacker News"
+    },
+    {
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "url": "https://github.com/needlestack/lest-c64",
+        "timestamp": "2026-12-04T23:17:08.355400",
+        "source": "Hacker News"
     }
 ]
