@@ -701578,5 +701578,11 @@
         "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms.html",
         "timestamp": "2026-12-04T07:21:40.205566",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: ISH – a Rust agent runtime with SDKs for six languages",
+        "url": "https://github.com/ish-harness/ish-harness",
+        "timestamp": "2026-12-04T07:21:40.205598",
+        "source": "Hacker News"
     }
 ]
