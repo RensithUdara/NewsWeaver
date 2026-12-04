@@ -702010,5 +702010,11 @@
         "url": "https://news.ycombinator.com/item?id=50762488",
         "timestamp": "2026-12-04T16:12:44.647377",
         "source": "Hacker News"
+    },
+    {
+        "title": "Emitting typed assembly so we don't have to rely solely on the Rust compiler",
+        "url": "https://www.reddit.com/r/rust/comments/1ycrkvm/emitting_typed_assembly_so_we_dont_have_to_rely/",
+        "timestamp": "2026-12-04T16:12:44.647409",
+        "source": "Hacker News"
     }
 ]
