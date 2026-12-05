@@ -703180,5 +703180,11 @@
         "url": "https://www.vulncheck.com/blog/openemr-under-siege",
         "timestamp": "2026-12-05T21:28:29.629648",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+        "url": "https://ibexlang.org/polars.html",
+        "timestamp": "2026-12-05T21:28:29.629665",
+        "source": "Hacker News"
     }
 ]
