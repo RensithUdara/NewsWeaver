@@ -702910,5 +702910,11 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
         "timestamp": "2026-12-05T13:36:49.037983",
         "source": "Hacker News"
+    },
+    {
+        "title": "Winc is a desktop editor built with Rust and its own rendering engine",
+        "url": "https://github.com/DEEIX-AI/Winc",
+        "timestamp": "2026-12-05T13:36:49.038005",
+        "source": "Hacker News"
     }
 ]
