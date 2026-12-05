@@ -702814,5 +702814,11 @@
         "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
         "timestamp": "2026-12-05T13:36:48.839553",
         "source": "Hacker News"
+    },
+    {
+        "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+        "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+        "timestamp": "2026-12-05T13:36:48.839597",
+        "source": "Hacker News"
     }
 ]
