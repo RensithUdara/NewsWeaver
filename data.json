@@ -703270,5 +703270,11 @@
         "url": "https://ghuntley.com/answer/",
         "timestamp": "2026-12-05T21:28:29.866308",
         "source": "Hacker News"
+    },
+    {
+        "title": "Sanctum: \"Swap the classical ECDH part of the exchange from x25519 to secp384r1\"",
+        "url": "https://github.com/jorisvink/sanctum/commit/c0972c36ad9fcbd790427a08d7e8ea1cc2327d9e",
+        "timestamp": "2026-12-05T21:28:29.866327",
+        "source": "Hacker News"
     }
 ]
