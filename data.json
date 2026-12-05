@@ -703126,5 +703126,11 @@
         "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
         "timestamp": "2026-12-05T21:28:29.629452",
         "source": "Hacker News"
+    },
+    {
+        "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+        "url": "https://dreamstation.systems/personal/dkimdebian.html",
+        "timestamp": "2026-12-05T21:28:29.629472",
+        "source": "Hacker News"
     }
 ]
