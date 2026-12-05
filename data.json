@@ -702856,5 +702856,11 @@
         "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
         "timestamp": "2026-12-05T13:36:48.839742",
         "source": "Hacker News"
+    },
+    {
+        "title": "Running 1k Standalone SQLite Databases Inside SQL Server",
+        "url": "https://sqlartist.github.io/posts/running-1000-standalone-sqlite-databases-inside-sql-server/",
+        "timestamp": "2026-12-05T13:36:48.839914",
+        "source": "Hacker News"
     }
 ]
