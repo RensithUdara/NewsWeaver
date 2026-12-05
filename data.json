@@ -703234,5 +703234,11 @@
         "url": "https://scene.p10node.org/en",
         "timestamp": "2026-12-05T21:28:29.629829",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+        "url": "https://github.com/microtun/microtun-boot",
+        "timestamp": "2026-12-05T21:28:29.629862",
+        "source": "Hacker News"
     }
 ]
