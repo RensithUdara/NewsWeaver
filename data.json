@@ -703012,5 +703012,11 @@
         "url": "https://datahyena.com/research/venture-now-runs-on-two-clocks/",
         "timestamp": "2026-12-05T13:36:49.038448",
         "source": "Hacker News"
+    },
+    {
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs",
+        "timestamp": "2026-12-05T13:36:49.038467",
+        "source": "Hacker News"
     }
 ]
