@@ -702796,5 +702796,11 @@
         "url": "https://tornikeo.com/your-attention-costs-100k/",
         "timestamp": "2026-12-05T13:36:48.839465",
         "source": "Hacker News"
+    },
+    {
+        "title": "Why not rewrite ESLint in Rust?",
+        "url": "https://github.com/eslint/eslint/discussions/21626",
+        "timestamp": "2026-12-05T13:36:48.839505",
+        "source": "Hacker News"
     }
 ]
