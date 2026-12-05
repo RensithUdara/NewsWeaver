@@ -703420,5 +703420,11 @@
         "url": "https://nyneon.net/tools/ai-detector/",
         "timestamp": "2026-12-05T21:28:29.866795",
         "source": "Hacker News"
+    },
+    {
+        "title": "I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate",
+        "url": "https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa",
+        "timestamp": "2026-12-05T21:28:29.899535",
+        "source": "Dev.to"
     }
 ]
