@@ -703036,5 +703036,11 @@
         "url": "https://slowedlab.com/",
         "timestamp": "2026-12-05T13:36:49.038530",
         "source": "Hacker News"
+    },
+    {
+        "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+        "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
+        "timestamp": "2026-12-05T13:36:49.175594",
+        "source": "Dev.to"
     }
 ]
