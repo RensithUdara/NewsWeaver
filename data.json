@@ -702880,5 +702880,11 @@
         "url": "https://en.wikipedia.org/wiki/Dufuna_canoe",
         "timestamp": "2026-12-05T13:36:48.840033",
         "source": "Hacker News"
+    },
+    {
+        "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+        "url": "https://nand2mario.github.io/posts/2026/z86/",
+        "timestamp": "2026-12-05T13:36:48.840053",
+        "source": "Hacker News"
     }
 ]
