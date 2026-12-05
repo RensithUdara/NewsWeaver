@@ -702694,5 +702694,11 @@
         "url": "https://github.com/hbbio/rc",
         "timestamp": "2026-12-05T04:26:18.632853",
         "source": "Hacker News"
+    },
+    {
+        "title": "Forge v2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+        "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+        "timestamp": "2026-12-05T04:26:18.632884",
+        "source": "Hacker News"
     }
 ]
