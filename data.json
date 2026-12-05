@@ -703144,5 +703144,11 @@
         "url": "https://mistral.ai/products/vibe/",
         "timestamp": "2026-12-05T21:28:29.629511",
         "source": "Hacker News"
+    },
+    {
+        "title": "Yes, P-256 is probably cooked",
+        "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+        "timestamp": "2026-12-05T21:28:29.629529",
+        "source": "Hacker News"
     }
 ]
