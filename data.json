@@ -702862,5 +702862,11 @@
         "url": "https://sqlartist.github.io/posts/running-1000-standalone-sqlite-databases-inside-sql-server/",
         "timestamp": "2026-12-05T13:36:48.839914",
         "source": "Hacker News"
+    },
+    {
+        "title": "Counting large numbers of events in small floating point registers",
+        "url": "https://dotat.at/@/2026-12-02-approx-count.html",
+        "timestamp": "2026-12-05T13:36:48.839954",
+        "source": "Hacker News"
     }
 ]
