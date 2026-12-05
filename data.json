@@ -702574,5 +702574,11 @@
         "url": "https://andonlabs.com/evals/mmm-bench",
         "timestamp": "2026-12-05T04:26:18.559020",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rust (game) is being rewritten in C#",
+        "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+        "timestamp": "2026-12-05T04:26:18.559365",
+        "source": "Hacker News"
     }
 ]
