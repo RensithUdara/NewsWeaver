@@ -703924,5 +703924,11 @@
         "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1",
         "timestamp": "2026-12-06T10:49:14.910061",
         "source": "Hacker News"
+    },
+    {
+        "title": "Run Inworld Voice Isolator on Apple Silicon with Core ML",
+        "url": "https://soniqo.audio/blog/inworld-voice-isolator-coreml",
+        "timestamp": "2026-12-06T10:49:14.910077",
+        "source": "Hacker News"
     }
 ]
