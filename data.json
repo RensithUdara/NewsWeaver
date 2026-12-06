@@ -703768,5 +703768,11 @@
         "url": "https://www.producthunt.com/products/catchy",
         "timestamp": "2026-12-06T02:34:39.796269",
         "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "timestamp": "2026-12-06T10:49:14.711837",
+        "source": "Hacker News"
     }
 ]
