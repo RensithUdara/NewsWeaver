@@ -703828,5 +703828,11 @@
         "url": "https://new.life.com/stories-details/michael-levin-consciousness",
         "timestamp": "2026-12-06T10:49:14.712276",
         "source": "Hacker News"
+    },
+    {
+        "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+        "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+        "timestamp": "2026-12-06T10:49:14.712291",
+        "source": "Hacker News"
     }
 ]
