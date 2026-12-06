@@ -704008,5 +704008,11 @@
         "url": "https://github.com/word-sys/word-sys-pdf-editor",
         "timestamp": "2026-12-06T10:49:14.910293",
         "source": "Hacker News"
+    },
+    {
+        "title": "Running QCOW2 Images on Hyper-V Instead of QEMU/KVM on WSL2",
+        "url": "https://blog.benyamin.xyz/2026/12/06/how-to-run-linux-cloud-image-qcow2-in-hyper-v-windows-with-cloud-init/",
+        "timestamp": "2026-12-06T10:49:14.910308",
+        "source": "Hacker News"
     }
 ]
