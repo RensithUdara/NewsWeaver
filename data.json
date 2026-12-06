@@ -703804,5 +703804,11 @@
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
         "timestamp": "2026-12-06T10:49:14.712078",
         "source": "Hacker News"
+    },
+    {
+        "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+        "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+        "timestamp": "2026-12-06T10:49:14.712093",
+        "source": "Hacker News"
     }
 ]
