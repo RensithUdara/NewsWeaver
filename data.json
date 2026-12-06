@@ -704302,5 +704302,11 @@
         "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
         "timestamp": "2026-12-06T18:55:32.689821",
         "source": "Hacker News"
+    },
+    {
+        "title": "Find out where each core physically sits on an Intel Xeon Sapphire Rapids die",
+        "url": "https://github.com/naveline67/xeon-meshmap",
+        "timestamp": "2026-12-06T18:55:32.689855",
+        "source": "Hacker News"
     }
 ]
