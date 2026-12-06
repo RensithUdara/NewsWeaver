@@ -703570,5 +703570,11 @@
         "url": "https://terenceang.com/blog/2026-08-18-hema-esl-clock",
         "timestamp": "2026-12-06T02:34:39.326179",
         "source": "Hacker News"
+    },
+    {
+        "title": "Implementing 128-bit atomics in Cranelift",
+        "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+        "timestamp": "2026-12-06T02:34:39.326193",
+        "source": "Hacker News"
     }
 ]
