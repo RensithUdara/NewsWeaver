@@ -703960,5 +703960,11 @@
         "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
         "timestamp": "2026-12-06T10:49:14.910158",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Claude Code's /stats double-counts tokens, so I built a local Wrapped",
+        "url": "https://github.com/KartikGupta2007/aurafarm",
+        "timestamp": "2026-12-06T10:49:14.910173",
+        "source": "Hacker News"
     }
 ]
