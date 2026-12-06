@@ -704284,5 +704284,11 @@
         "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261116-359266/",
         "timestamp": "2026-12-06T18:55:32.689719",
         "source": "Hacker News"
+    },
+    {
+        "title": "4.5M-Parameter English TTS Model Hits #1 on Hugging Face",
+        "url": "https://huggingface.co/spaces/hf-audio/open_tts_leaderboard",
+        "timestamp": "2026-12-06T18:55:32.689753",
+        "source": "Hacker News"
     }
 ]
