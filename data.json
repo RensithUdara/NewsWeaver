@@ -703666,5 +703666,11 @@
         "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
         "timestamp": "2026-12-06T02:34:39.522742",
         "source": "Hacker News"
+    },
+    {
+        "title": "GL.iNet admits using reverse shells on routers during breach response",
+        "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "timestamp": "2026-12-06T02:34:39.522756",
+        "source": "Hacker News"
     }
 ]
