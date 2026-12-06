@@ -704362,5 +704362,11 @@
         "url": "https://www.youtube.com/watch?v=B7B0FaxazeI",
         "timestamp": "2026-12-06T18:55:32.690186",
         "source": "Hacker News"
+    },
+    {
+        "title": "Dasha: PostgreSQL Perfomance Dashboard",
+        "url": "https://github.com/dbulashev/dasha",
+        "timestamp": "2026-12-06T18:55:32.690217",
+        "source": "Hacker News"
     }
 ]
