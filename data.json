@@ -703756,5 +703756,11 @@
         "url": "https://baccyflap.com/noai/",
         "timestamp": "2026-12-06T02:34:39.522971",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+        "url": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+        "timestamp": "2026-12-06T02:34:39.645556",
+        "source": "Dev.to"
     }
 ]
