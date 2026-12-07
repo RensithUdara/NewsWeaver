@@ -705388,5 +705388,11 @@
         "url": "https://boob.horse/",
         "timestamp": "2026-12-07T22:59:05.284966",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+        "url": "https://github.com/EveningStudy/verre",
+        "timestamp": "2026-12-07T22:59:05.284997",
+        "source": "Hacker News"
     }
 ]
