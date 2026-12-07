@@ -705178,5 +705178,11 @@
         "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
         "timestamp": "2026-12-07T22:59:05.028811",
         "source": "Hacker News"
+    },
+    {
+        "title": "A Better UTF-8 Automaton",
+        "url": "https://orlp.net/blog/utf8-dfa/",
+        "timestamp": "2026-12-07T22:59:05.028843",
+        "source": "Hacker News"
     }
 ]
