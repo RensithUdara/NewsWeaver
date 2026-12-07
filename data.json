@@ -704962,5 +704962,11 @@
         "url": "https://dev.profullstack.com/~anthony/blog/286-post.html",
         "timestamp": "2026-12-07T09:17:02.610032",
         "source": "Hacker News"
+    },
+    {
+        "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
+        "url": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+        "timestamp": "2026-12-07T09:17:02.610053",
+        "source": "Hacker News"
     }
 ]
