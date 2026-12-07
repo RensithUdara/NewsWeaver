@@ -705244,5 +705244,11 @@
         "url": "https://takeitapart.app/",
         "timestamp": "2026-12-07T22:59:05.029230",
         "source": "Hacker News"
+    },
+    {
+        "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+        "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+        "timestamp": "2026-12-07T22:59:05.029296",
+        "source": "Hacker News"
     }
 ]
