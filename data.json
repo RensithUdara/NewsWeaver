@@ -705220,5 +705220,11 @@
         "url": "https://arxiv.org/abs/2612.07426",
         "timestamp": "2026-12-07T22:59:05.029035",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+        "url": "https://github.com/gitkb/meta",
+        "timestamp": "2026-12-07T22:59:05.029065",
+        "source": "Hacker News"
     }
 ]
