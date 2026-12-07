@@ -704650,5 +704650,11 @@
         "url": "https://photonamous.com/",
         "timestamp": "2026-12-07T00:51:06.461642",
         "source": "Hacker News"
+    },
+    {
+        "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+        "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/",
+        "timestamp": "2026-12-07T00:51:06.461662",
+        "source": "Hacker News"
     }
 ]
