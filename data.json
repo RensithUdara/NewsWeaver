@@ -704902,5 +704902,11 @@
         "url": "https://retrocomputing.stackexchange.com/questions/6381",
         "timestamp": "2026-12-07T09:17:02.609785",
         "source": "Hacker News"
+    },
+    {
+        "title": "Amazon Ergo 1.1T MoE at 26.09 tok/s on 1x 96GB RTX PRO 6000 Blackwell",
+        "url": "https://github.com/tedin7/ergo-compact-lab",
+        "timestamp": "2026-12-07T09:17:02.609805",
+        "source": "Hacker News"
     }
 ]
