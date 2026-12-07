@@ -704512,5 +704512,11 @@
         "url": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
         "timestamp": "2026-12-07T00:51:06.221242",
         "source": "Hacker News"
+    },
+    {
+        "title": "Learnings from running an LLM honeypot network",
+        "url": "https://vectoral.com/blog/llm-honeypot-network",
+        "timestamp": "2026-12-07T00:51:06.221262",
+        "source": "Hacker News"
     }
 ]
