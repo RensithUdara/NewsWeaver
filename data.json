@@ -705406,5 +705406,11 @@
         "url": "https://venturenews.fyi/?=hn",
         "timestamp": "2026-12-07T22:59:05.285060",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: I trained the world's best Catan model on my MacBook",
+        "url": "https://github.com/jvstokes/catan",
+        "timestamp": "2026-12-07T22:59:05.285091",
+        "source": "Hacker News"
     }
 ]
