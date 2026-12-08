@@ -705658,5 +705658,11 @@
         "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
         "timestamp": "2026-12-08T08:03:32.994791",
         "source": "Hacker News"
+    },
+    {
+        "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+        "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+        "timestamp": "2026-12-08T08:03:32.994805",
+        "source": "Hacker News"
     }
 ]
