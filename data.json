@@ -706024,5 +706024,11 @@
         "url": "https://news.ycombinator.com/item?id=50805617",
         "timestamp": "2026-12-08T20:17:44.297532",
         "source": "Hacker News"
+    },
+    {
+        "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+        "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+        "timestamp": "2026-12-08T20:17:44.297564",
+        "source": "Hacker News"
     }
 ]
