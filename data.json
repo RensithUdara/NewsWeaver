@@ -705688,5 +705688,11 @@
         "url": "https://www.youtube.com/watch?v=DQvijKyWub0",
         "timestamp": "2026-12-08T08:03:33.361704",
         "source": "Hacker News"
+    },
+    {
+        "title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
+        "url": "https://browsesafe.perplexity.ai/leaderboard/",
+        "timestamp": "2026-12-08T08:03:33.361731",
+        "source": "Hacker News"
     }
 ]
