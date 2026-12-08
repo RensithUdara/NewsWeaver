@@ -705934,5 +705934,11 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
         "timestamp": "2026-12-08T20:17:44.297184",
         "source": "Hacker News"
+    },
+    {
+        "title": "Security Update Regarding HashiCorp CI Systems",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "timestamp": "2026-12-08T20:17:44.297226",
+        "source": "Hacker News"
     }
 ]
