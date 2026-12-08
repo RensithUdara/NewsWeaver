@@ -706180,5 +706180,11 @@
         "url": "https://www.ibtimes.co.uk/mercedes-benz-voluntary-buyout-scheme-germany-workers-1837242",
         "timestamp": "2026-12-08T20:17:44.433910",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Warpgate 0.32 – open-source bastion with post-quantum TLS and SSH",
+        "url": "https://github.com/warp-tech/warpgate/releases/tag/v0.32.0",
+        "timestamp": "2026-12-08T20:17:44.433931",
+        "source": "Hacker News"
     }
 ]
