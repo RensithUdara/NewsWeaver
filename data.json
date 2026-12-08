@@ -705724,5 +705724,11 @@
         "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
         "timestamp": "2026-12-08T08:03:33.361803",
         "source": "Hacker News"
+    },
+    {
+        "title": "Freebase. A Supabase/Directus/Convex Alternative",
+        "url": "https://github.com/freebase-fun/freebase",
+        "timestamp": "2026-12-08T08:03:33.361833",
+        "source": "Hacker News"
     }
 ]
