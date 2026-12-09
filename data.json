@@ -706444,5 +706444,11 @@
         "url": "https://github.com/google/anneal",
         "timestamp": "2026-12-09T04:52:27.202430",
         "source": "Hacker News"
+    },
+    {
+        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+        "timestamp": "2026-12-09T04:52:27.202508",
+        "source": "Hacker News"
     }
 ]
