@@ -706648,5 +706648,11 @@
         "url": "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys",
         "timestamp": "2026-12-09T04:52:27.444260",
         "source": "Hacker News"
+    },
+    {
+        "title": "ML-DSA Token Signing in Duende IdentityServer: A Proof of Concept",
+        "url": "https://duendesoftware.com/blog/ml-dsa-token-signing-in-duende-identityserver-a-proof-of-concept",
+        "timestamp": "2026-12-09T04:52:27.444281",
+        "source": "Hacker News"
     }
 ]
