@@ -706978,5 +706978,11 @@
         "url": "https://github.com/second-moment-ai/shmem",
         "timestamp": "2026-12-09T18:36:37.798859",
         "source": "Hacker News"
+    },
+    {
+        "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents",
+        "url": "https://github.com/anthropics/claude-code/issues/114233",
+        "timestamp": "2026-12-09T18:36:37.798893",
+        "source": "Hacker News"
     }
 ]
