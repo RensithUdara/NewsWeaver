@@ -706570,5 +706570,11 @@
         "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
         "timestamp": "2026-12-09T04:52:27.443981",
         "source": "Hacker News"
+    },
+    {
+        "title": "Teaching distributed SQLite to agree on what time it is",
+        "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+        "timestamp": "2026-12-09T04:52:27.444001",
+        "source": "Hacker News"
     }
 ]
