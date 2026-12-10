@@ -707236,5 +707236,11 @@
         "url": "https://soghoian.net/blog/internet-needs-new-locks/",
         "timestamp": "2026-12-10T07:53:44.691286",
         "source": "Hacker News"
+    },
+    {
+        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "timestamp": "2026-12-10T07:53:44.691305",
+        "source": "Hacker News"
     }
 ]
