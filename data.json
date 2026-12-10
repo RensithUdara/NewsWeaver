@@ -707542,5 +707542,11 @@
         "url": "https://blog.plover.com/tech/tmpdir.html",
         "timestamp": "2026-12-10T07:53:44.886083",
         "source": "Hacker News"
+    },
+    {
+        "title": "ML Engineer Guide: Feature Store vs. Data Warehouse",
+        "url": "https://www.hopsworks.ai/post/feature-store-vs-data-warehouse",
+        "timestamp": "2026-12-10T07:53:44.886098",
+        "source": "Hacker News"
     }
 ]
