@@ -707278,5 +707278,11 @@
         "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
         "timestamp": "2026-12-10T07:53:44.691403",
         "source": "Hacker News"
+    },
+    {
+        "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+        "timestamp": "2026-12-10T07:53:44.691419",
+        "source": "Hacker News"
     }
 ]
