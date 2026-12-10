@@ -707284,5 +707284,11 @@
         "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
         "timestamp": "2026-12-10T07:53:44.691419",
         "source": "Hacker News"
+    },
+    {
+        "title": ".NET Framework flaw lets unauthenticated attackers run code",
+        "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+        "timestamp": "2026-12-10T07:53:44.691434",
+        "source": "Hacker News"
     }
 ]
