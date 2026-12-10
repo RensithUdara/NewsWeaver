@@ -707248,5 +707248,11 @@
         "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
         "timestamp": "2026-12-10T07:53:44.691323",
         "source": "Hacker News"
+    },
+    {
+        "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+        "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+        "timestamp": "2026-12-10T07:53:44.691340",
+        "source": "Hacker News"
     }
 ]
