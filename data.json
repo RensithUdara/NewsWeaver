@@ -708400,5 +708400,11 @@
         "url": "https://macondo.xword.club/",
         "timestamp": "2026-12-11T15:58:54.364702",
         "source": "Hacker News"
+    },
+    {
+        "title": "If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Crypto",
+        "url": "https://eprint.iacr.org/2026/3242",
+        "timestamp": "2026-12-11T15:58:54.364736",
+        "source": "Hacker News"
     }
 ]
