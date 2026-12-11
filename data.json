@@ -708394,5 +708394,11 @@
         "url": "https://proton.me/blog/lumo-code-api",
         "timestamp": "2026-12-11T15:58:54.364666",
         "source": "Hacker News"
+    },
+    {
+        "title": "Macondo: A crossword board game AI, written in Go and Zig",
+        "url": "https://macondo.xword.club/",
+        "timestamp": "2026-12-11T15:58:54.364702",
+        "source": "Hacker News"
     }
 ]
