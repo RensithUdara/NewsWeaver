@@ -707914,5 +707914,11 @@
         "url": "https://github.com/oidlabs-com/Lexoid",
         "timestamp": "2026-12-11T00:55:26.655843",
         "source": "Hacker News"
+    },
+    {
+        "title": "Nginx security advisories: Not vulnerable: 1.31.11+, 1.30.9+",
+        "url": "https://nginx.org/en/security_advisories.html",
+        "timestamp": "2026-12-11T00:55:26.655858",
+        "source": "Hacker News"
     }
 ]
