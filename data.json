@@ -708382,5 +708382,11 @@
         "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
         "timestamp": "2026-12-11T15:58:54.364594",
         "source": "Hacker News"
+    },
+    {
+        "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+        "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+        "timestamp": "2026-12-11T15:58:54.364631",
+        "source": "Hacker News"
     }
 ]
