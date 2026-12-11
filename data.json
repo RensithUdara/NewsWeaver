@@ -707848,5 +707848,11 @@
         "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
         "timestamp": "2026-12-11T00:55:26.457963",
         "source": "Hacker News"
+    },
+    {
+        "title": "OpenWrt: Changes to the Security Support Policy",
+        "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
+        "timestamp": "2026-12-11T00:55:26.457978",
+        "source": "Hacker News"
     }
 ]
