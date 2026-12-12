@@ -708856,5 +708856,11 @@
         "url": "https://www.newyorker.com/books/page-turner/our-greatest-political-novelist",
         "timestamp": "2026-12-12T08:04:28.771965",
         "source": "Hacker News"
+    },
+    {
+        "title": "Degenview: Open-source TradingView alternative with Pine script support",
+        "url": "https://github.com/degenview/degenview",
+        "timestamp": "2026-12-12T08:04:28.771999",
+        "source": "Hacker News"
     }
 ]
