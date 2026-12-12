@@ -708772,5 +708772,11 @@
         "url": "https://rdui.app",
         "timestamp": "2026-12-12T08:04:28.530989",
         "source": "Hacker News"
+    },
+    {
+        "title": "Crush v1.0",
+        "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+        "timestamp": "2026-12-12T08:04:28.531021",
+        "source": "Hacker News"
     }
 ]
