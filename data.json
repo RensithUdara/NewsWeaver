@@ -709186,5 +709186,11 @@
         "url": "https://github.com/McFredward/TableTop-Beamer",
         "timestamp": "2026-12-12T23:58:42.734243",
         "source": "Hacker News"
+    },
+    {
+        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "timestamp": "2026-12-12T23:58:42.734264",
+        "source": "Hacker News"
     }
 ]
