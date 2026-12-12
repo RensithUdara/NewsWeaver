@@ -709426,5 +709426,11 @@
         "url": "https://codesheetqr.com/picture-qr/how-it-works",
         "timestamp": "2026-12-12T23:58:42.966972",
         "source": "Hacker News"
+    },
+    {
+        "title": "How small can the LLM be to triage Kubernetes incidents?",
+        "url": "https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/",
+        "timestamp": "2026-12-12T23:58:42.967012",
+        "source": "Hacker News"
     }
 ]
