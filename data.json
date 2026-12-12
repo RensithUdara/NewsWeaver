@@ -709168,5 +709168,11 @@
         "url": "https://math.mit.edu/~drew/erh/",
         "timestamp": "2026-12-12T23:58:42.734174",
         "source": "Hacker News"
+    },
+    {
+        "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+        "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+        "timestamp": "2026-12-12T23:58:42.734199",
+        "source": "Hacker News"
     }
 ]
