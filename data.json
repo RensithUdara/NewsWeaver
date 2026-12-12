@@ -708730,5 +708730,11 @@
         "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
         "timestamp": "2026-12-12T08:04:28.530688",
         "source": "Hacker News"
+    },
+    {
+        "title": "Jank is being renamed to ClojureNative",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "timestamp": "2026-12-12T08:04:28.530721",
+        "source": "Hacker News"
     }
 ]
