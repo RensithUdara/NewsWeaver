@@ -709162,5 +709162,11 @@
         "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
         "timestamp": "2026-12-12T23:58:42.734149",
         "source": "Hacker News"
+    },
+    {
+        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "url": "https://math.mit.edu/~drew/erh/",
+        "timestamp": "2026-12-12T23:58:42.734174",
+        "source": "Hacker News"
     }
 ]
