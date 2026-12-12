@@ -708898,5 +708898,11 @@
         "url": "https://twitter.com/tyler/status/2131402832574046227",
         "timestamp": "2026-12-12T08:04:28.772227",
         "source": "Hacker News"
+    },
+    {
+        "title": "Gel: A Graph-Relational Database",
+        "url": "https://github.com/geldata/gel",
+        "timestamp": "2026-12-12T08:04:28.772262",
+        "source": "Hacker News"
     }
 ]
