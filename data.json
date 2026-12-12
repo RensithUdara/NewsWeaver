@@ -709240,5 +709240,11 @@
         "url": "https://github.com/jthwho/bmds",
         "timestamp": "2026-12-12T23:58:42.734426",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+        "url": "https://github.com/tuct/alpstuga-esphome",
+        "timestamp": "2026-12-12T23:58:42.734446",
+        "source": "Hacker News"
     }
 ]
