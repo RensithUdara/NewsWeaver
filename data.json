@@ -708826,5 +708826,11 @@
         "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
         "timestamp": "2026-12-12T08:04:28.531314",
         "source": "Hacker News"
+    },
+    {
+        "title": "PostHog got attacked and what we're doing about it",
+        "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+        "timestamp": "2026-12-12T08:04:28.531346",
+        "source": "Hacker News"
     }
 ]
