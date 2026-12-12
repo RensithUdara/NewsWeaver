@@ -708790,5 +708790,11 @@
         "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
         "timestamp": "2026-12-12T08:04:28.531088",
         "source": "Hacker News"
+    },
+    {
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "url": "https://arxiv.org/abs/2509.24372",
+        "timestamp": "2026-12-12T08:04:28.531154",
+        "source": "Hacker News"
     }
 ]
