@@ -708832,5 +708832,11 @@
         "url": "https://posthog.com/blog/posthog-attack-dec-2026",
         "timestamp": "2026-12-12T08:04:28.531346",
         "source": "Hacker News"
+    },
+    {
+        "title": "Formal verification comes to V: from assertions to proofs",
+        "url": "https://vlang.veery.blog/post/47/formal-verification-comes-to-v-from-assertions-to-proofs",
+        "timestamp": "2026-12-12T08:04:28.771847",
+        "source": "Hacker News"
     }
 ]
