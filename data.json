@@ -709696,5 +709696,11 @@
         "url": "https://peterashbysmith.substack.com/p/the-internet-isnt-dead",
         "timestamp": "2026-12-13T12:07:24.533747",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rheo: A static site engine based on Typst",
+        "url": "https://tangled.org/fcl.ohrg.org/rheo",
+        "timestamp": "2026-12-13T12:07:24.533781",
+        "source": "Hacker News"
     }
 ]
