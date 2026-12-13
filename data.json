@@ -709702,5 +709702,11 @@
         "url": "https://tangled.org/fcl.ohrg.org/rheo",
         "timestamp": "2026-12-13T12:07:24.533781",
         "source": "Hacker News"
+    },
+    {
+        "title": "Patching Kubernetes without a release: closing CVE-2026-124275 early",
+        "url": "https://www.digitalocean.com/blog/patching-kubernetes-without-release",
+        "timestamp": "2026-12-13T12:07:24.533814",
+        "source": "Hacker News"
     }
 ]
