@@ -709582,5 +709582,11 @@
         "url": "https://news.ycombinator.com/item?id=50872798",
         "timestamp": "2026-12-13T12:07:24.325021",
         "source": "Hacker News"
+    },
+    {
+        "title": "Memory safe C and C++, checked at compile time",
+        "url": "https://safe-c-project.github.io/",
+        "timestamp": "2026-12-13T12:07:24.325074",
+        "source": "Hacker News"
     }
 ]
