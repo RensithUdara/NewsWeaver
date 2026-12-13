@@ -709624,5 +709624,11 @@
         "url": "https://github.com/rokartur/rscode",
         "timestamp": "2026-12-13T12:07:24.325404",
         "source": "Hacker News"
+    },
+    {
+        "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+        "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+        "timestamp": "2026-12-13T12:07:24.325470",
+        "source": "Hacker News"
     }
 ]
