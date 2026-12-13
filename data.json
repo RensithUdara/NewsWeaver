@@ -709714,5 +709714,11 @@
         "url": "https://shumok.app/",
         "timestamp": "2026-12-13T12:07:24.533847",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Financial Sentiment – small MIT-licensed model for financial text tone",
+        "url": "https://github.com/arsentev-ai/finbert-alternative-financial-sentiment",
+        "timestamp": "2026-12-13T12:07:24.533880",
+        "source": "Hacker News"
     }
 ]
