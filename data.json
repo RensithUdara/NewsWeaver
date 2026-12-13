@@ -709636,5 +709636,11 @@
         "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
         "timestamp": "2026-12-13T12:07:24.325502",
         "source": "Hacker News"
+    },
+    {
+        "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+        "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+        "timestamp": "2026-12-13T12:07:24.325534",
+        "source": "Hacker News"
     }
 ]
