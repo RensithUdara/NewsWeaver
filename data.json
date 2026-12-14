@@ -710422,5 +710422,11 @@
         "url": "https://status.hashicorp.com",
         "timestamp": "2026-12-14T20:04:05.099650",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Grad – open-source post-training stack for developers",
+        "url": "https://github.com/gradiated/grad",
+        "timestamp": "2026-12-14T20:04:05.099665",
+        "source": "Hacker News"
     }
 ]
