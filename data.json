@@ -710530,5 +710530,11 @@
         "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
         "timestamp": "2026-12-14T20:04:05.099913",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+        "url": "https://github.com/rafaelfranca/rails-formal",
+        "timestamp": "2026-12-14T20:04:05.099927",
+        "source": "Hacker News"
     }
 ]
