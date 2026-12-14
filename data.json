@@ -710896,5 +710896,11 @@
         "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
         "timestamp": "2026-12-14T20:04:05.732609",
         "source": "TechCrunch"
+    },
+    {
+        "title": "Clarifying random() Cache",
+        "url": "https://css-tricks.com/css-random-cache/",
+        "timestamp": "2026-12-14T20:04:07.287496",
+        "source": "CSS-Tricks"
     }
 ]
