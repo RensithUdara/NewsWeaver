@@ -710416,5 +710416,11 @@
         "url": "https://peachsim.com/why",
         "timestamp": "2026-12-14T20:04:05.099636",
         "source": "Hacker News"
+    },
+    {
+        "title": "HashiCorp HCP Terraform is still down after the weekend",
+        "url": "https://status.hashicorp.com",
+        "timestamp": "2026-12-14T20:04:05.099650",
+        "source": "Hacker News"
     }
 ]
