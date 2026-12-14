@@ -710020,5 +710020,11 @@
         "url": "https://news.ycombinator.com/item?id=50876124",
         "timestamp": "2026-12-14T03:43:51.045684",
         "source": "Hacker News"
+    },
+    {
+        "title": "MIT CADR Lisp Machine Emulator in the Browser",
+        "url": "https://stass.github.io/webcadr/",
+        "timestamp": "2026-12-14T03:43:51.045706",
+        "source": "Hacker News"
     }
 ]
