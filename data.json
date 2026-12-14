@@ -710500,5 +710500,11 @@
         "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
         "timestamp": "2026-12-14T20:04:05.099839",
         "source": "Hacker News"
+    },
+    {
+        "title": "An O(N) implicit representation for the Koch Snowflake",
+        "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+        "timestamp": "2026-12-14T20:04:05.099854",
+        "source": "Hacker News"
     }
 ]
