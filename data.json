@@ -709942,5 +709942,11 @@
         "url": "https://www.producthunt.com/products/trash-day-3",
         "timestamp": "2026-12-13T12:07:24.732727",
         "source": "Product Hunt — The best new products, every day"
+    },
+    {
+        "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+        "timestamp": "2026-12-14T03:43:51.045350",
+        "source": "Hacker News"
     }
 ]
