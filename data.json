@@ -710080,5 +710080,11 @@
         "url": "https://www.sid.ai/research/llm-output-vs-human-text",
         "timestamp": "2026-12-14T03:43:51.045903",
         "source": "Hacker News"
+    },
+    {
+        "title": "Opus and Sonnet keep breaking written rules in skills",
+        "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+        "timestamp": "2026-12-14T03:43:51.045923",
+        "source": "Hacker News"
     }
 ]
