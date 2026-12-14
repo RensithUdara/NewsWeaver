@@ -710374,5 +710374,11 @@
         "url": "https://openai.com/index/meet-skydive/",
         "timestamp": "2026-12-14T20:04:05.099483",
         "source": "Hacker News"
+    },
+    {
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "timestamp": "2026-12-14T20:04:05.099518",
+        "source": "Hacker News"
     }
 ]
