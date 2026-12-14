@@ -710260,5 +710260,11 @@
         "url": "https://www.sciencealert.com/world-first-quantum-entanglement-achieved-between-a-free-electron-and-a-photon",
         "timestamp": "2026-12-14T03:43:51.180775",
         "source": "Hacker News"
+    },
+    {
+        "title": "Running Rust's PR CI in 36 Minutes on Buildkite",
+        "url": "https://jdc.io/rust-ci-on-buildkite/",
+        "timestamp": "2026-12-14T03:43:51.180796",
+        "source": "Hacker News"
     }
 ]
