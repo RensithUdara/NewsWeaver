@@ -710200,5 +710200,11 @@
         "url": "https://github.com/wrong-nebula/sculta",
         "timestamp": "2026-12-14T03:43:51.180564",
         "source": "Hacker News"
+    },
+    {
+        "title": "Multiple Return Values, Without Boxing",
+        "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
+        "timestamp": "2026-12-14T03:43:51.180586",
+        "source": "Hacker News"
     }
 ]
