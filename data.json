@@ -710668,5 +710668,11 @@
         "url": "https://theseus.dev/blog/scaling-our-approach-to-evals",
         "timestamp": "2026-12-14T20:04:05.298450",
         "source": "Hacker News"
+    },
+    {
+        "title": "KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT)",
+        "url": "https://github.com/gettsw/kv-cartridge",
+        "timestamp": "2026-12-14T20:04:05.298464",
+        "source": "Hacker News"
     }
 ]
