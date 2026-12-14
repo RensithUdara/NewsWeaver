@@ -710194,5 +710194,11 @@
         "url": "https://www.youtube.com/watch?v=jQNDOvz_lv4",
         "timestamp": "2026-12-14T03:43:51.180543",
         "source": "Hacker News"
+    },
+    {
+        "title": "Pure-Rust 3D modeling engine for AI agents",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "timestamp": "2026-12-14T03:43:51.180564",
+        "source": "Hacker News"
     }
 ]
