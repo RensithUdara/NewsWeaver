@@ -710602,5 +710602,11 @@
         "url": "https://www.webcrawler.com",
         "timestamp": "2026-12-14T20:04:05.298293",
         "source": "Hacker News"
+    },
+    {
+        "title": "Canadian Flair Airlines Breached",
+        "url": "https://globalnews.ca/news/12191493/flair-airlines-data-breach/",
+        "timestamp": "2026-12-14T20:04:05.298307",
+        "source": "Hacker News"
     }
 ]
