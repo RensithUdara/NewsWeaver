@@ -710716,5 +710716,11 @@
         "url": "https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/",
         "timestamp": "2026-12-14T20:04:05.298568",
         "source": "Hacker News"
+    },
+    {
+        "title": "Xcaml: A fork of OCaml to make it more like rust and Golang",
+        "url": "https://zksecurity.github.io/xcaml/",
+        "timestamp": "2026-12-14T20:04:05.298583",
+        "source": "Hacker News"
     }
 ]
