@@ -711490,5 +711490,11 @@
         "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html",
         "timestamp": "2026-12-15T14:57:26.251202",
         "source": "Hacker News"
+    },
+    {
+        "title": "Same 259-test Android suite on 5 CI emulator setups: results and workflows",
+        "url": "https://github.com/mitmol/android-ci-emulator-benchmark",
+        "timestamp": "2026-12-15T14:57:26.251228",
+        "source": "Hacker News"
     }
 ]
