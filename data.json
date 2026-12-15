@@ -710926,5 +710926,11 @@
         "url": "https://google.github.io/mecari/",
         "timestamp": "2026-12-15T11:28:57.674705",
         "source": "Hacker News"
+    },
+    {
+        "title": "Technical Review at Oxide",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "timestamp": "2026-12-15T11:28:57.674739",
+        "source": "Hacker News"
     }
 ]
