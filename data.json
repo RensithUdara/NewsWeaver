@@ -711046,5 +711046,11 @@
         "url": "https://blog.baldassari.me/a-safer-setup-for-vibe-coding/",
         "timestamp": "2026-12-15T11:28:57.940054",
         "source": "Hacker News"
+    },
+    {
+        "title": "Sandboxing Pi: Bubblewrap vs. Podman",
+        "url": "https://wooptoo.com/blog/pi-sandbox-bubblewrap-podman/",
+        "timestamp": "2026-12-15T11:28:57.940087",
+        "source": "Hacker News"
     }
 ]
