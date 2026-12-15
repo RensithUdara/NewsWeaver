@@ -711406,5 +711406,11 @@
         "url": "https://seatingchartplan.com/",
         "timestamp": "2026-12-15T14:57:26.250838",
         "source": "Hacker News"
+    },
+    {
+        "title": "Taming TEEGRIS: A heap overflow in Samsung's fingerprint trustlet",
+        "url": "https://mathewsolnik.com/writeups/taming-teegris-part1/",
+        "timestamp": "2026-12-15T14:57:26.250863",
+        "source": "Hacker News"
     }
 ]
