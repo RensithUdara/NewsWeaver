@@ -711058,5 +711058,11 @@
         "url": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
         "timestamp": "2026-12-15T11:28:57.940124",
         "source": "Hacker News"
+    },
+    {
+        "title": "Plurnk agent beats the popular harnesses and frontier models",
+        "url": "https://github.com/plurnk/plurnk-bench/releases/tag/evidence-2026-12-14-appworld-v13-rtx5070",
+        "timestamp": "2026-12-15T11:28:57.940162",
+        "source": "Hacker News"
     }
 ]
