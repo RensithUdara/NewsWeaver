@@ -712294,5 +712294,11 @@
         "url": "https://www.abc.net.au/news/2026-12-16/woolworths-hack-behind-the-scenes/107500700",
         "timestamp": "2026-12-16T18:03:42.882972",
         "source": "Hacker News"
+    },
+    {
+        "title": "MeitouClient – Open-source reimplementation of the Kenshi engine",
+        "url": "https://github.com/VlcekM/MeitouClient",
+        "timestamp": "2026-12-16T18:03:42.882988",
+        "source": "Hacker News"
     }
 ]
