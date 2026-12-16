@@ -711742,5 +711742,11 @@
         "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
         "timestamp": "2026-12-16T07:16:53.543278",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+        "url": "https://github.com/cleett/amda",
+        "timestamp": "2026-12-16T07:16:53.543310",
+        "source": "Hacker News"
     }
 ]
