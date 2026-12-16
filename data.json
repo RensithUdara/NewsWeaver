@@ -712264,5 +712264,11 @@
         "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
         "timestamp": "2026-12-16T18:03:42.882890",
         "source": "Hacker News"
+    },
+    {
+        "title": "How HN: Werk, file-based stages, script checks, and guardrails for coding agents",
+        "url": "https://github.com/werk-dev/werk",
+        "timestamp": "2026-12-16T18:03:42.882906",
+        "source": "Hacker News"
     }
 ]
