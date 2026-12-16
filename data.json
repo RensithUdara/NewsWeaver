@@ -712198,5 +712198,11 @@
         "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
         "timestamp": "2026-12-16T18:03:42.776997",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Stepci – A GDB-style step-debugger with rollback for GitHub Actions",
+        "url": "https://github.com/vmskonakanchi/stepci",
+        "timestamp": "2026-12-16T18:03:42.882676",
+        "source": "Hacker News"
     }
 ]
