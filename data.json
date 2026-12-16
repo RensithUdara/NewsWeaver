@@ -712696,5 +712696,11 @@
         "url": "https://www.doi.org/",
         "timestamp": "2026-12-16T23:57:24.607697",
         "source": "Hacker News"
+    },
+    {
+        "title": "A Vim plugin to edit ansible vault files transparently",
+        "url": "https://github.com/chmduquesne/ansible_vault.vim",
+        "timestamp": "2026-12-16T23:57:24.607722",
+        "source": "Hacker News"
     }
 ]
