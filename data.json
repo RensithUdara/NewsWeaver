@@ -712108,5 +712108,11 @@
         "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
         "timestamp": "2026-12-16T18:03:42.776602",
         "source": "Hacker News"
+    },
+    {
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "url": "https://arxiv.org/abs/2612.23815",
+        "timestamp": "2026-12-16T18:03:42.776620",
+        "source": "Hacker News"
     }
 ]
