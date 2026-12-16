@@ -712342,5 +712342,11 @@
         "url": "https://ginger.tinq.dev?src=hn",
         "timestamp": "2026-12-16T18:03:42.883121",
         "source": "Hacker News"
+    },
+    {
+        "title": "Instructions per cycle on AMD Zen 6",
+        "url": "https://lemire.me/blog/2026/12/16/instructions-per-cycle-on-amd-zen-6/",
+        "timestamp": "2026-12-16T18:03:42.883138",
+        "source": "Hacker News"
     }
 ]
