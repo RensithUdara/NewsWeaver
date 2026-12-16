@@ -711718,5 +711718,11 @@
         "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
         "timestamp": "2026-12-16T07:16:53.543150",
         "source": "Hacker News"
+    },
+    {
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "url": "https://github.com/rfgplk/fibmalloc",
+        "timestamp": "2026-12-16T07:16:53.543182",
+        "source": "Hacker News"
     }
 ]
