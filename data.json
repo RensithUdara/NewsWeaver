@@ -711682,5 +711682,11 @@
         "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
         "timestamp": "2026-12-16T07:16:53.542903",
         "source": "Hacker News"
+    },
+    {
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "timestamp": "2026-12-16T07:16:53.542986",
+        "source": "Hacker News"
     }
 ]
