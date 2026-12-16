@@ -712156,5 +712156,11 @@
         "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
         "timestamp": "2026-12-16T18:03:42.776752",
         "source": "Hacker News"
+    },
+    {
+        "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+        "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "timestamp": "2026-12-16T18:03:42.776785",
+        "source": "Hacker News"
     }
 ]
