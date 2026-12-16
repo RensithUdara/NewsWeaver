@@ -712546,5 +712546,11 @@
         "url": "https://news.ycombinator.com/item?id=50927814",
         "timestamp": "2026-12-16T23:57:24.414458",
         "source": "Hacker News"
+    },
+    {
+        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "timestamp": "2026-12-16T23:57:24.414475",
+        "source": "Hacker News"
     }
 ]
