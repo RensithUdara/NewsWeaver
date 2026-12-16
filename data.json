@@ -712630,5 +712630,11 @@
         "url": "https://pgpony.app/",
         "timestamp": "2026-12-16T23:57:24.414743",
         "source": "Hacker News"
+    },
+    {
+        "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
+        "url": "https://sushantdhiman.dev/blog/redis-decode-2/",
+        "timestamp": "2026-12-16T23:57:24.414757",
+        "source": "Hacker News"
     }
 ]
