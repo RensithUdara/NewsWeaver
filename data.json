@@ -712654,5 +712654,11 @@
         "url": "https://www.youtube.com/watch?v=s28haUNGQbM",
         "timestamp": "2026-12-16T23:57:24.607579",
         "source": "Hacker News"
+    },
+    {
+        "title": "From GPUs to Wafers: How Gimlet Built the First Heterogeneous Inference Cloud",
+        "url": "https://gimletlabs.ai/blog/gpus-to-wafers",
+        "timestamp": "2026-12-16T23:57:24.607612",
+        "source": "Hacker News"
     }
 ]
