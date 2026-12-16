@@ -712258,5 +712258,11 @@
         "url": "https://chiarohq.com/soc-2/audit-cost-history",
         "timestamp": "2026-12-16T18:03:42.882873",
         "source": "Hacker News"
+    },
+    {
+        "title": "Fish Audio Realtime1-Mini-Thinker",
+        "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+        "timestamp": "2026-12-16T18:03:42.882890",
+        "source": "Hacker News"
     }
 ]
