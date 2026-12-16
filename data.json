@@ -712612,5 +712612,11 @@
         "url": "https://arxiv.org/abs/2612.21142",
         "timestamp": "2026-12-16T23:57:24.414692",
         "source": "Hacker News"
+    },
+    {
+        "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+        "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+        "timestamp": "2026-12-16T23:57:24.414705",
+        "source": "Hacker News"
     }
 ]
