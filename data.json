@@ -712678,5 +712678,11 @@
         "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
         "timestamp": "2026-12-16T23:57:24.607655",
         "source": "Hacker News"
+    },
+    {
+        "title": "ResearchShelf: Self-hosted, server-first library for research papers",
+        "url": "https://github.com/aryan-pan/researchshelf",
+        "timestamp": "2026-12-16T23:57:24.607668",
+        "source": "Hacker News"
     }
 ]
