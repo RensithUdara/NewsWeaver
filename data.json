@@ -712330,5 +712330,11 @@
         "url": "https://bleu.green/m5-nax-playbook/",
         "timestamp": "2026-12-16T18:03:42.883087",
         "source": "Hacker News"
+    },
+    {
+        "title": "It is easy to make regular expressions blow up in Node.js",
+        "url": "https://lemire.me/blog/2026/12/16/each-extra-a-doubles-the-time-of-this-regular-expression/",
+        "timestamp": "2026-12-16T18:03:42.883104",
+        "source": "Hacker News"
     }
 ]
