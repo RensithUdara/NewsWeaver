@@ -712552,5 +712552,11 @@
         "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
         "timestamp": "2026-12-16T23:57:24.414475",
         "source": "Hacker News"
+    },
+    {
+        "title": "Upcoming Critical PHP Security Release",
+        "url": "https://www.php.net/archive/2026.php",
+        "timestamp": "2026-12-16T23:57:24.414489",
+        "source": "Hacker News"
     }
 ]
