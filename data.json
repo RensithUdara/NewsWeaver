@@ -712240,5 +712240,11 @@
         "url": "https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009",
         "timestamp": "2026-12-16T18:03:42.882821",
         "source": "Hacker News"
+    },
+    {
+        "title": "Build training datasets in LanceDB without migrating your video archive",
+        "url": "https://www.lancedb.com/blog/build-training-datasets-without-migrating-video-archive",
+        "timestamp": "2026-12-16T18:03:42.882838",
+        "source": "Hacker News"
     }
 ]
