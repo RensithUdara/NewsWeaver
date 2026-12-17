@@ -713698,5 +713698,11 @@
         "url": "https://github.com/Hitendra1632/skillworld",
         "timestamp": "2026-12-17T17:14:24.778490",
         "source": "Hacker News"
+    },
+    {
+        "title": "EnvGuard–I audited 21 live Hugging Face OpenEnv RL environments (42.9% had bugs)",
+        "url": "https://github.com/mmalinovski/envguard",
+        "timestamp": "2026-12-17T17:14:24.778504",
+        "source": "Hacker News"
     }
 ]
