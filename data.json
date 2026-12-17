@@ -713866,5 +713866,11 @@
         "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
         "timestamp": "2026-12-17T21:16:33.961119",
         "source": "Hacker News"
+    },
+    {
+        "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "timestamp": "2026-12-17T21:16:33.961162",
+        "source": "Hacker News"
     }
 ]
