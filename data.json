@@ -712918,5 +712918,11 @@
         "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
         "timestamp": "2026-12-16T23:57:25.992732",
         "source": "CSS-Tricks"
+    },
+    {
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214",
+        "timestamp": "2026-12-17T04:41:13.046094",
+        "source": "Hacker News"
     }
 ]
