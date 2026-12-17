@@ -713728,5 +713728,11 @@
         "url": "https://divert.cloud/defenders",
         "timestamp": "2026-12-17T17:14:24.778559",
         "source": "Hacker News"
+    },
+    {
+        "title": "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery in LLMs",
+        "url": "https://dmodel.ai/loopmask/",
+        "timestamp": "2026-12-17T17:14:24.778573",
+        "source": "Hacker News"
     }
 ]
