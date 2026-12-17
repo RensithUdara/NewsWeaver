@@ -713266,5 +713266,11 @@
         "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
         "timestamp": "2026-12-17T11:16:48.233096",
         "source": "Hacker News"
+    },
+    {
+        "title": "OXIL: Hybrid Rust/Metal LLM engine (3.3s 500K cold start, 162 tok/s M1 Max)",
+        "url": "https://github.com/zach0028/oxil/blob/main/docs/DIRECT_METAL_ENGINE.md",
+        "timestamp": "2026-12-17T11:16:48.233114",
+        "source": "Hacker News"
     }
 ]
