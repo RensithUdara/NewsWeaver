@@ -714088,5 +714088,11 @@
         "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
         "timestamp": "2026-12-17T21:16:34.207237",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit",
+        "url": "https://github.com/bhanuprassad/lifefetch",
+        "timestamp": "2026-12-17T21:16:34.207269",
+        "source": "Hacker News"
     }
 ]
