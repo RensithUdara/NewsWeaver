@@ -713590,5 +713590,11 @@
         "url": "https://typerion.dev",
         "timestamp": "2026-12-17T17:14:24.778242",
         "source": "Hacker News"
+    },
+    {
+        "title": "Spn – A content-addressed build system for C and C++",
+        "url": "https://spader.zone/spn/",
+        "timestamp": "2026-12-17T17:14:24.778256",
+        "source": "Hacker News"
     }
 ]
