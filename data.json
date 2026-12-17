@@ -713860,5 +713860,11 @@
         "url": "https://thijs.net/posts/epstein-files-unshredded",
         "timestamp": "2026-12-17T21:16:33.961058",
         "source": "Hacker News"
+    },
+    {
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "timestamp": "2026-12-17T21:16:33.961119",
+        "source": "Hacker News"
     }
 ]
