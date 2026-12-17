@@ -713296,5 +713296,11 @@
         "url": "https://github.com/inoion/Stream-Next-Fest",
         "timestamp": "2026-12-17T11:16:48.233187",
         "source": "Hacker News"
+    },
+    {
+        "title": "Per-request token counts from 144 coding-agent runs (offline viewer)",
+        "url": "https://github.com/voracompute/agent-token-traces",
+        "timestamp": "2026-12-17T11:16:48.233204",
+        "source": "Hacker News"
     }
 ]
