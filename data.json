@@ -713872,5 +713872,11 @@
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
         "timestamp": "2026-12-17T21:16:33.961162",
         "source": "Hacker News"
+    },
+    {
+        "title": "Mojo v1.3.0",
+        "url": "https://mojolang.org/releases/v1.3.0/",
+        "timestamp": "2026-12-17T21:16:33.961231",
+        "source": "Hacker News"
     }
 ]
