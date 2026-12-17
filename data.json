@@ -713236,5 +713236,11 @@
         "url": "https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9",
         "timestamp": "2026-12-17T11:16:48.051111",
         "source": "Hacker News"
+    },
+    {
+        "title": "Microsoft skips WinUI for GPUI in rebuilt Xbox PC app",
+        "url": "https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/",
+        "timestamp": "2026-12-17T11:16:48.233001",
+        "source": "Hacker News"
     }
 ]
