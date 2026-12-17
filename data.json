@@ -712924,5 +712924,11 @@
         "url": "https://seclists.org/oss-sec/2026/q4/1214",
         "timestamp": "2026-12-17T04:41:13.046094",
         "source": "Hacker News"
+    },
+    {
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "timestamp": "2026-12-17T04:41:13.046111",
+        "source": "Hacker News"
     }
 ]
