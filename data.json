@@ -713074,5 +713074,11 @@
         "url": "https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/",
         "timestamp": "2026-12-17T04:41:13.179445",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: I abliterated a 35B model in 69 minutes for $7.38, Here's the Story",
+        "url": "https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF",
+        "timestamp": "2026-12-17T04:41:13.179459",
+        "source": "Hacker News"
     }
 ]
