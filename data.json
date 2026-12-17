@@ -713332,5 +713332,11 @@
         "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
         "timestamp": "2026-12-17T11:16:48.233289",
         "source": "Hacker News"
+    },
+    {
+        "title": "Barracuda ESG exploited zero-day: log injection to root, CVSS 9.2",
+        "url": "https://trust.barracuda.com/security/cve-2026-151754",
+        "timestamp": "2026-12-17T11:16:48.233306",
+        "source": "Hacker News"
     }
 ]
