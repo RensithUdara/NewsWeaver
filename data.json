@@ -713302,5 +713302,11 @@
         "url": "https://github.com/voracompute/agent-token-traces",
         "timestamp": "2026-12-17T11:16:48.233204",
         "source": "Hacker News"
+    },
+    {
+        "title": "The X-Forwarded-* vs. Forwarded Header Conundrum",
+        "url": "https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults/",
+        "timestamp": "2026-12-17T11:16:48.233220",
+        "source": "Hacker News"
     }
 ]
