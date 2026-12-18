@@ -715078,5 +715078,11 @@
         "url": "https://buf.build/blog/streaming-protobuf-in-the-browser",
         "timestamp": "2026-12-18T17:19:43.905432",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+        "url": "https://github.com/hridaya423/kelvin",
+        "timestamp": "2026-12-18T17:19:43.905454",
+        "source": "Hacker News"
     }
 ]
