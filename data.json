@@ -715258,5 +715258,11 @@
         "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
         "timestamp": "2026-12-18T21:14:15.505860",
         "source": "Hacker News"
+    },
+    {
+        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "timestamp": "2026-12-18T21:14:15.505907",
+        "source": "Hacker News"
     }
 ]
