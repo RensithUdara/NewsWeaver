@@ -714694,5 +714694,11 @@
         "url": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
         "timestamp": "2026-12-18T11:56:37.700296",
         "source": "Hacker News"
+    },
+    {
+        "title": "Cross-compile portable Rust binaries without Docker, GCC",
+        "url": "https://github.com/messense/cargo-portable",
+        "timestamp": "2026-12-18T11:56:37.700317",
+        "source": "Hacker News"
     }
 ]
