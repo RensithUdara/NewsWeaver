@@ -714568,5 +714568,11 @@
         "url": "https://www.gingerbill.org/article/2026/12/12/internal-is-not-private/",
         "timestamp": "2026-12-18T05:56:53.893477",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: A zero-allocation reverse proxy and load balancer in Zig",
+        "url": "https://zoxy.io/",
+        "timestamp": "2026-12-18T05:56:53.893509",
+        "source": "Hacker News"
     }
 ]
