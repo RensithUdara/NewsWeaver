@@ -714322,5 +714322,11 @@
         "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
         "timestamp": "2026-12-18T00:42:40.383939",
         "source": "Hacker News"
+    },
+    {
+        "title": "MLIR Visualization Tool",
+        "url": "https://github.com/sriramster/MLIRViz",
+        "timestamp": "2026-12-18T00:42:40.383957",
+        "source": "Hacker News"
     }
 ]
