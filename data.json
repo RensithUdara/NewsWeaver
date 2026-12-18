@@ -714370,5 +714370,11 @@
         "url": "https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html",
         "timestamp": "2026-12-18T00:42:40.384089",
         "source": "Hacker News"
+    },
+    {
+        "title": "Expanding proc macros without executing them",
+        "url": "https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them/",
+        "timestamp": "2026-12-18T00:42:40.384107",
+        "source": "Hacker News"
     }
 ]
