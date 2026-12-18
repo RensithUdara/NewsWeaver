@@ -714340,5 +714340,11 @@
         "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
         "timestamp": "2026-12-18T00:42:40.383993",
         "source": "Hacker News"
+    },
+    {
+        "title": "Cross-Platform Rust Allocators: Why I Chose Mimalloc over Jemalloc",
+        "url": "https://vilgelm.com/blog/19-cross-platform-rust-allocators-why-i-chose-mimalloc-over/",
+        "timestamp": "2026-12-18T00:42:40.384011",
+        "source": "Hacker News"
     }
 ]
