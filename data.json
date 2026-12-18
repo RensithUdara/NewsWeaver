@@ -714382,5 +714382,11 @@
         "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
         "timestamp": "2026-12-18T00:42:40.384126",
         "source": "Hacker News"
+    },
+    {
+        "title": "A native API for Linux configuration: varlink and systemd",
+        "url": "https://lwn.net/Articles/1107815/",
+        "timestamp": "2026-12-18T00:42:40.384143",
+        "source": "Hacker News"
     }
 ]
