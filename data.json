@@ -714484,5 +714484,11 @@
         "url": "https://news.ycombinator.com/item?id=50947432",
         "timestamp": "2026-12-18T05:56:53.892995",
         "source": "Hacker News"
+    },
+    {
+        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "timestamp": "2026-12-18T05:56:53.893029",
+        "source": "Hacker News"
     }
 ]
