@@ -714316,5 +714316,11 @@
         "url": "https://github.com/x0doit/claude-codex-mcp",
         "timestamp": "2026-12-18T00:42:40.383921",
         "source": "Hacker News"
+    },
+    {
+        "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+        "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+        "timestamp": "2026-12-18T00:42:40.383939",
+        "source": "Hacker News"
     }
 ]
