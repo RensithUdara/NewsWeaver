@@ -714442,5 +714442,11 @@
         "url": "https://arxiv.org/abs/2612.26424",
         "timestamp": "2026-12-18T05:56:53.650527",
         "source": "Hacker News"
+    },
+    {
+        "title": "GCC, Clang and Rust string sorting is quadratically slow",
+        "url": "https://github.com/tczajka/slow-sort",
+        "timestamp": "2026-12-18T05:56:53.650810",
+        "source": "Hacker News"
     }
 ]
