@@ -715384,5 +715384,11 @@
         "url": "https://syndarvik.is/index.html?lang=en&src=hn",
         "timestamp": "2026-12-18T21:14:15.714724",
         "source": "Hacker News"
+    },
+    {
+        "title": "GitHub Apps now trust Actions workflows as credentials",
+        "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+        "timestamp": "2026-12-18T21:14:15.714740",
+        "source": "Hacker News"
     }
 ]
