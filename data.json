@@ -714214,5 +714214,11 @@
         "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
         "timestamp": "2026-12-18T00:42:40.179821",
         "source": "Hacker News"
+    },
+    {
+        "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+        "url": "https://github.com/12123124/0prompt",
+        "timestamp": "2026-12-18T00:42:40.179874",
+        "source": "Hacker News"
     }
 ]
