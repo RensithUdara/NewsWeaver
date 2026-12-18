@@ -714310,5 +714310,11 @@
         "url": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
         "timestamp": "2026-12-18T00:42:40.383904",
         "source": "Hacker News"
+    },
+    {
+        "title": "Claude × Codex: an MCP server that lets Claude draw via the Codex desktop app",
+        "url": "https://github.com/x0doit/claude-codex-mcp",
+        "timestamp": "2026-12-18T00:42:40.383921",
+        "source": "Hacker News"
     }
 ]
