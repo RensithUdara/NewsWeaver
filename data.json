@@ -714226,5 +714226,11 @@
         "url": "https://lampepfl.github.io/atc/",
         "timestamp": "2026-12-18T00:42:40.383605",
         "source": "Hacker News"
+    },
+    {
+        "title": "SonicWall SMA 1000 auth bypass (CVSS 9.8) under suspected exploitation",
+        "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+        "timestamp": "2026-12-18T00:42:40.383642",
+        "source": "Hacker News"
     }
 ]
