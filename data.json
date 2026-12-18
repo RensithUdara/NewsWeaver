@@ -714772,5 +714772,11 @@
         "url": "https://lars.ingebrigtsen.no/2026/12/11/the-future-of-editors/",
         "timestamp": "2026-12-18T11:56:37.700607",
         "source": "Hacker News"
+    },
+    {
+        "title": "Cross-Site WebSocket Hijacking in the RongYuan Unified Keyboard Driver",
+        "url": "https://github.com/Rickidevs/rongyuan-driver-cswsh",
+        "timestamp": "2026-12-18T11:56:37.700626",
+        "source": "Hacker News"
     }
 ]
