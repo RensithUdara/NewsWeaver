@@ -714622,5 +714622,11 @@
         "url": "https://news.ycombinator.com/item?id=50947176",
         "timestamp": "2026-12-18T05:56:53.893767",
         "source": "Hacker News"
+    },
+    {
+        "title": "Making Performant Haskell Dataframes",
+        "url": "https://www.datahaskell.org/blog/2026/12/18/making-performant-haskell-dataframes.html",
+        "timestamp": "2026-12-18T05:56:53.893804",
+        "source": "Hacker News"
     }
 ]
