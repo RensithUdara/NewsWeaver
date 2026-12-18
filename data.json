@@ -715366,5 +715366,11 @@
         "url": "https://subjective.work/blog/piskuit/en.html",
         "timestamp": "2026-12-18T21:14:15.714675",
         "source": "Hacker News"
+    },
+    {
+        "title": "Dangling CNAMEs: subdomain takeover in three dig commands",
+        "url": "https://tenty.dev/blog/dangling-cnames-subdomain-takeover-in-three-dig-commands",
+        "timestamp": "2026-12-18T21:14:15.714691",
+        "source": "Hacker News"
     }
 ]
