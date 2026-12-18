@@ -714358,5 +714358,11 @@
         "url": "https://endsdontjustifythemeans.com/p/20-christmas-things-to-listen-to",
         "timestamp": "2026-12-18T00:42:40.384053",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rust Tokio Mutex vs. Std Mutex: It's Not about Performance",
+        "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+        "timestamp": "2026-12-18T00:42:40.384071",
+        "source": "Hacker News"
     }
 ]
