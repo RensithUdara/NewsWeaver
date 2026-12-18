@@ -714436,5 +714436,11 @@
         "url": "https://meet.hn",
         "timestamp": "2026-12-18T05:56:53.650203",
         "source": "Hacker News"
+    },
+    {
+        "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+        "url": "https://arxiv.org/abs/2612.26424",
+        "timestamp": "2026-12-18T05:56:53.650527",
+        "source": "Hacker News"
     }
 ]
