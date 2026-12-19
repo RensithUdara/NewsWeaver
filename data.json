@@ -715960,5 +715960,11 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7966419/",
         "timestamp": "2026-12-19T05:40:49.788214",
         "source": "Hacker News"
+    },
+    {
+        "title": "CVE-2026-131524: Cisco VPN Web Server Remote Code Execution Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-131524",
+        "timestamp": "2026-12-19T05:40:49.788285",
+        "source": "Hacker News"
     }
 ]
