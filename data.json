@@ -715966,5 +715966,11 @@
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-131524",
         "timestamp": "2026-12-19T05:40:49.788285",
         "source": "Hacker News"
+    },
+    {
+        "title": "Starship Flight 16",
+        "url": "https://www.spacex.com/launches/starship-flight-16",
+        "timestamp": "2026-12-19T05:40:49.788357",
+        "source": "Hacker News"
     }
 ]
