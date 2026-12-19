@@ -716650,5 +716650,11 @@
         "url": "https://areweoverelectronyet.com/",
         "timestamp": "2026-12-19T19:27:00.329877",
         "source": "Hacker News"
+    },
+    {
+        "title": "Google releases an open-source tool that reduces coding agent token usage",
+        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "timestamp": "2026-12-19T19:27:00.329972",
+        "source": "Hacker News"
     }
 ]
