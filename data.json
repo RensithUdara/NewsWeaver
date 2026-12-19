@@ -716830,5 +716830,11 @@
         "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
         "timestamp": "2026-12-19T19:27:00.542453",
         "source": "Hacker News"
+    },
+    {
+        "title": "CPM - A Cargo Like Build Tool For C",
+        "url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+        "timestamp": "2026-12-19T19:27:00.628974",
+        "source": "Dev.to"
     }
 ]
