@@ -716410,5 +716410,11 @@
         "url": "https://offpunk.net/index.html",
         "timestamp": "2026-12-19T15:50:20.463703",
         "source": "Hacker News"
+    },
+    {
+        "title": "HLCC, verified Yugolang toolchain, builds the Linux kernel and beats Clang/mold",
+        "url": "https://serjective.org/blog/humanitys-last-compiler-linker/",
+        "timestamp": "2026-12-19T15:50:20.463745",
+        "source": "Hacker News"
     }
 ]
