@@ -716572,5 +716572,11 @@
         "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
         "timestamp": "2026-12-19T15:50:20.464357",
         "source": "Hacker News"
+    },
+    {
+        "title": "Chasm: Optimizing Assembler for Malbolge, Dis and Malbolge Unshackled",
+        "url": "https://github.com/nn-ht/chasm",
+        "timestamp": "2026-12-19T15:50:20.464383",
+        "source": "Hacker News"
     }
 ]
