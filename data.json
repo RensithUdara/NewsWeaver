@@ -716086,5 +716086,11 @@
         "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
         "timestamp": "2026-12-19T11:02:01.067707",
         "source": "Hacker News"
+    },
+    {
+        "title": "Gitlab.com now supports post-quantum SSH keys",
+        "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+        "timestamp": "2026-12-19T11:02:01.067721",
+        "source": "Hacker News"
     }
 ]
