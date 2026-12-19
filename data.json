@@ -716752,5 +716752,11 @@
         "url": "https://news.ycombinator.com/item?id=50968837",
         "timestamp": "2026-12-19T19:27:00.542050",
         "source": "Hacker News"
+    },
+    {
+        "title": "No Thanks",
+        "url": "https://github.com/anthropics/rattle/pull/27",
+        "timestamp": "2026-12-19T19:27:00.542080",
+        "source": "Hacker News"
     }
 ]
