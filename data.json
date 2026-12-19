@@ -715558,5 +715558,11 @@
         "url": "https://bongo.cat/",
         "timestamp": "2026-12-19T00:32:59.075855",
         "source": "Hacker News"
+    },
+    {
+        "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+        "url": "https://arxiv.org/abs/2612.28930",
+        "timestamp": "2026-12-19T00:32:59.075897",
+        "source": "Hacker News"
     }
 ]
