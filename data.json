@@ -716194,5 +716194,11 @@
         "url": "https://news.ycombinator.com/item?id=50963686",
         "timestamp": "2026-12-19T11:02:01.125207",
         "source": "Hacker News"
+    },
+    {
+        "title": "CPU Utilization is Wrong (2017)",
+        "url": "https://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html",
+        "timestamp": "2026-12-19T11:02:01.125222",
+        "source": "Hacker News"
     }
 ]
