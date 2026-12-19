@@ -716260,5 +716260,11 @@
         "url": "https://breach.blue",
         "timestamp": "2026-12-19T11:02:01.125373",
         "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia NOCA: Open-source sandboxed computer-use agent",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "timestamp": "2026-12-19T11:02:01.125386",
+        "source": "Hacker News"
     }
 ]
