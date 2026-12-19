@@ -716434,5 +716434,11 @@
         "url": "https://johnhass.com/jauth/",
         "timestamp": "2026-12-19T15:50:20.463821",
         "source": "Hacker News"
+    },
+    {
+        "title": "A Rust implementation of the conceptual linker from Linkers and Loaders",
+        "url": "https://github.com/aimannajjar/linkers_loaders",
+        "timestamp": "2026-12-19T15:50:20.463844",
+        "source": "Hacker News"
     }
 ]
