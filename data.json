@@ -717094,5 +717094,11 @@
         "url": "https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/",
         "timestamp": "2026-12-19T22:26:20.797319",
         "source": "Hacker News"
+    },
+    {
+        "title": "How to Test Risky Feature Branches in Production Without Breaking Everything",
+        "url": "https://medium.com/@saleyn/catch-it-before-production-does-experiment-pods-in-kubernetes-8b269605d725",
+        "timestamp": "2026-12-19T22:26:20.797342",
+        "source": "Hacker News"
     }
 ]
