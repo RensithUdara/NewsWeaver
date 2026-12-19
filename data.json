@@ -716080,5 +716080,11 @@
         "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
         "timestamp": "2026-12-19T11:02:01.067693",
         "source": "Hacker News"
+    },
+    {
+        "title": "Making Firecracker Deterministic",
+        "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
+        "timestamp": "2026-12-19T11:02:01.067707",
+        "source": "Hacker News"
     }
 ]
