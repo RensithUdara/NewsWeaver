@@ -715858,5 +715858,11 @@
         "url": "https://dev.meta.ai/models/muse-video",
         "timestamp": "2026-12-19T05:40:49.535552",
         "source": "Hacker News"
+    },
+    {
+        "title": "Scalable MatMul-free language modeling on neuromorphic hardware",
+        "url": "https://www.nature.com/articles/s43588-026-01089-4",
+        "timestamp": "2026-12-19T05:40:49.786943",
+        "source": "Hacker News"
     }
 ]
