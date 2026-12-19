@@ -716500,5 +716500,11 @@
         "url": "https://news.ycombinator.com/item?id=50966033",
         "timestamp": "2026-12-19T15:50:20.464073",
         "source": "Hacker News"
+    },
+    {
+        "title": "Run any inference engine in its own container with a more modular Dynamo",
+        "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "timestamp": "2026-12-19T15:50:20.464097",
+        "source": "Hacker News"
     }
 ]
