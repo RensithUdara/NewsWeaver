@@ -715546,5 +715546,11 @@
         "url": "https://portwatch-vi.xyz/",
         "timestamp": "2026-12-19T00:32:59.075770",
         "source": "Hacker News"
+    },
+    {
+        "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+        "url": "https://arxiv.org/abs/2612.14168",
+        "timestamp": "2026-12-19T00:32:59.075812",
+        "source": "Hacker News"
     }
 ]
