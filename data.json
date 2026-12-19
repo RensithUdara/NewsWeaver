@@ -715894,5 +715894,11 @@
         "url": "https://www.lesswrong.com/w/computing-overhang",
         "timestamp": "2026-12-19T05:40:49.787362",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+        "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+        "timestamp": "2026-12-19T05:40:49.787453",
+        "source": "Hacker News"
     }
 ]
