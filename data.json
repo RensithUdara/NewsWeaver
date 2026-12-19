@@ -716224,5 +716224,11 @@
         "url": "https://news.ycombinator.com/item?id=50963622",
         "timestamp": "2026-12-19T11:02:01.125279",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Windows Skydive,simple Windows computer-use MCP server written in Rust",
+        "url": "https://github.com/DollarAkshay/Windows-Skydive",
+        "timestamp": "2026-12-19T11:02:01.125293",
+        "source": "Hacker News"
     }
 ]
