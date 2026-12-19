@@ -716674,5 +716674,11 @@
         "url": "https://news.ycombinator.com/item?id=50968983",
         "timestamp": "2026-12-19T19:27:00.541597",
         "source": "Hacker News"
+    },
+    {
+        "title": "Pg_search: Text, Filters, and Vectors in One Unified Postgres Index",
+        "url": "https://www.paradedb.com/blog/filter-aware-vector-search",
+        "timestamp": "2026-12-19T19:27:00.541638",
+        "source": "Hacker News"
     }
 ]
