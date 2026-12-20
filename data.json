@@ -717214,5 +717214,11 @@
         "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131",
         "timestamp": "2026-12-20T01:15:28.791548",
         "source": "Hacker News"
+    },
+    {
+        "title": "Post-quantum JWT and HTTP headers",
+        "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
+        "timestamp": "2026-12-20T01:15:28.791563",
+        "source": "Hacker News"
     }
 ]
