@@ -717592,5 +717592,11 @@
         "url": "https://news.ycombinator.com/item?id=50975131",
         "timestamp": "2026-12-20T12:44:31.599507",
         "source": "Hacker News"
+    },
+    {
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers",
+        "timestamp": "2026-12-20T12:44:31.599546",
+        "source": "Hacker News"
     }
 ]
