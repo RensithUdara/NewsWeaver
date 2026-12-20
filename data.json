@@ -717280,5 +717280,11 @@
         "url": "https://openskydive.ai/how-it-works/",
         "timestamp": "2026-12-20T01:15:28.791709",
         "source": "Hacker News"
+    },
+    {
+        "title": "Towards More Robust Semantic Representations: From Vectors to Distributions",
+        "url": "https://github.com/jietra/semantic-invariants",
+        "timestamp": "2026-12-20T01:15:28.791723",
+        "source": "Hacker News"
     }
 ]
