@@ -717466,5 +717466,11 @@
         "url": "https://github.com/xibe-ai/xibe",
         "timestamp": "2026-12-20T06:26:26.070652",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: ZipSR-AdamW – Masterless BF16 and 4-bit SR AdamW in Triton (3.23B/p)",
+        "url": "https://github.com/a2o-labs/zipsr-adamw",
+        "timestamp": "2026-12-20T06:26:26.070673",
+        "source": "Hacker News"
     }
 ]
