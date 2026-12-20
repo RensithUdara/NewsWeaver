@@ -717664,5 +717664,11 @@
         "url": "https://agentcommunity.org/goalcup",
         "timestamp": "2026-12-20T12:44:31.709708",
         "source": "Hacker News"
+    },
+    {
+        "title": "Getting coding agents to do a performance audit",
+        "url": "https://chabot.dev/blog/benchmarking-the-performance-fixes-agents-were-sure-about/",
+        "timestamp": "2026-12-20T12:44:31.709727",
+        "source": "Hacker News"
     }
 ]
