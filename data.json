@@ -717346,5 +717346,11 @@
         "url": "https://news.ycombinator.com/item?id=50971917",
         "timestamp": "2026-12-20T01:15:28.791871",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Google Drive Semantic Search with Spring Boot and Pgvector",
+        "url": "https://github.com/kingofalldevs/Google-Drive-Semantic",
+        "timestamp": "2026-12-20T01:15:28.791886",
+        "source": "Hacker News"
     }
 ]
