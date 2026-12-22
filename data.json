@@ -718060,5 +718060,11 @@
         "url": "https://andonlabs.com/evals/vending-bench-3",
         "timestamp": "2026-12-22T11:44:12.050719",
         "source": "Hacker News"
+    },
+    {
+        "title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
+        "url": "https://github.com/AdamBoulton/dacia-api",
+        "timestamp": "2026-12-22T11:44:12.050732",
+        "source": "Hacker News"
     }
 ]
